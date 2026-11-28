@@ -1954,3 +1954,17 @@ img { max-width: 100%; }
   .tw-svg { width: 175vw; height: calc(175vw * 9 / 16); left: -60vw; top: -8vw; }
   .tw-pause { bottom: 10px; right: 12px; }
 }
+
+/* 灯り：工房の窓がぽつぽつ灯り、ラボの半球がふわっと光る */
+.tw-win { animation: tw-win 10s ease-in-out infinite; }
+@keyframes tw-win { 0%, 55%, 100% { fill: #cfe6ff; } 65%, 90% { fill: #ffe7a3; } }
+.tw-halo { opacity: 0.35; animation: tw-halo 3.2s ease-in-out infinite alternate; }
+@keyframes tw-halo { to { opacity: 0.95; } }
+.tw-dome { animation: tw-dome 3.2s ease-in-out infinite alternate; }
+@keyframes tw-dome { to { fill: #ffbf47; } }
+.tw-beacon { animation: tw-beacon 1.4s steps(1, end) infinite; }
+@keyframes tw-beacon { 50% { fill: #ffe0db; } }
+.tw.is-paused .tw-win, .tw.is-paused .tw-halo, .tw.is-paused .tw-dome, .tw.is-paused .tw-beacon { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .tw-win, .tw-halo, .tw-dome, .tw-beacon { animation: none; }
+}

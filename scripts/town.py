@@ -32,21 +32,27 @@ def stripes_x(x,y,w,d,z0,h,rows,col,gap=0.35):
         z=z0+0.3+r*(h-0.5)/rows
         s+=poly([P(x+w,y+0.18,z),P(x+w,y+d-0.18,z),P(x+w,y+d-0.18,z+gap),P(x+w,y+0.18,z+gap)],col)
     return s
-def grid_y(x,y,w,d,z0,h,rows,cols,col):
+LIT=[(1,0),(3,2),(4,1),(6,0),(2,1),(5,2)]  # 灯る窓（行, 列）
+def lit(r,q,side):
+    if (r,q) in LIT:
+        i=LIT.index((r,q))+(0 if side=='y' else 3)
+        return 'class="tw-win" style="animation-delay:-%.1fs"'%(i*1.7)
+    return ''
+def grid_y(x,y,w,d,z0,h,rows,cols,col,glow=False):
     s=''
     for r in range(rows):
         for q in range(cols):
             z=z0+0.35+r*(h-0.6)/rows; xx=x+0.22+q*(w-0.3)/cols
             ww=(w-0.3)/cols*0.6
-            s+=poly([P(xx,y+d,z),P(xx+ww,y+d,z),P(xx+ww,y+d,z+0.42),P(xx,y+d,z+0.42)],col)
+            s+=poly([P(xx,y+d,z),P(xx+ww,y+d,z),P(xx+ww,y+d,z+0.42),P(xx,y+d,z+0.42)],col,lit(r,q,'y') if glow else '')
     return s
-def grid_x(x,y,w,d,z0,h,rows,cols,col):
+def grid_x(x,y,w,d,z0,h,rows,cols,col,glow=False):
     s=''
     for r in range(rows):
         for q in range(cols):
             z=z0+0.35+r*(h-0.6)/rows; yy=y+0.22+q*(d-0.3)/cols
             ww=(d-0.3)/cols*0.6
-            s+=poly([P(x+w,yy,z),P(x+w,yy+ww,z),P(x+w,yy+ww,z+0.42),P(x+w,yy,z+0.42)],col)
+            s+=poly([P(x+w,yy,z),P(x+w,yy+ww,z),P(x+w,yy+ww,z+0.42),P(x+w,yy,z+0.42)],col,lit(rows-1-r,q,'x') if glow else '')
     return s
 RX=1.2247; RY=0.7071
 def cyl(cx,cy,r,h,z0=0,cols=('#2f86d6','#1f6fb8','#14548f'),top='#9cc4e8',bands=None,key=None,cap=None):
@@ -131,7 +137,7 @@ BL=shade('#7fb4e8','#3d8bd8','#2a6fbb'); NV=shade('#5a86c9','#2b5ea8','#1d4686')
 # kintone 工房：段々のタワー
 x,y=2,1.2
 box(x,y,2.6,2.6,1.2,0,NV)
-box(x+0.3,y+0.3,2.0,2.0,5.2,0,BL,extra=grid_y(x+0.3,y+0.3,2.0,2.0,0,5.2,7,3,'#cfe6ff')+grid_x(x+0.3,y+0.3,2.0,2.0,0,5.2,7,3,'#a8d0f7'))
+box(x+0.3,y+0.3,2.0,2.0,5.2,0,BL,extra=grid_y(x+0.3,y+0.3,2.0,2.0,0,5.2,7,3,'#cfe6ff',True)+grid_x(x+0.3,y+0.3,2.0,2.0,0,5.2,7,3,'#a8d0f7',True))
 box(x+0.7,y+0.7,1.2,1.2,0.8,5.2,NV,key=9.0)
 box(x+0.95,y+0.95,0.7,0.7,0.6,6.0,BL,key=9.1)
 ax_,ay_=P(x+1.3,y+1.3,6.6); add(9.2,'<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="#2b5ea8" stroke-width="4" stroke-linecap="round"/><circle cx="%.1f" cy="%.1f" r="7" fill="#f5a524"/>'%(ax_,ay_,ax_,ay_-38,ax_,ay_-42))
@@ -139,7 +145,7 @@ ax_,ay_=P(x+1.3,y+1.3,6.6); add(9.2,'<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1
 box(0,3.4,1.6,1.4,2.6,0,LT,extra=grid_y(0,3.4,1.6,1.4,0,2.6,3,2,'#ffffff')+grid_x(0,3.4,1.6,1.4,0,2.6,3,2,'#e8f2ff'))
 # 診断ラボ：ドーム付きの円柱
 cyl(9.2,2.6,1.35,3.0,0,bands=[(0.6,0.35,'#cfe6ff'),(1.4,0.35,'#cfe6ff'),(2.2,0.35,'#cfe6ff')],
-    cap=lambda x,y,rx,ry:'<path d="M%.1f %.1f A%.1f %.1f 0 0 1 %.1f %.1f Z" fill="#f5a524"/><ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="#f8c46b"/><line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="#1d4686" stroke-width="4" stroke-linecap="round"/><circle cx="%.1f" cy="%.1f" r="6" fill="#ff7a6b"/>'%(x-rx*0.75,y,rx*0.75,rx*0.6,x+rx*0.75,y,x,y,rx*0.75,ry*0.75,x,y-rx*0.6,x,y-rx*0.6-34,x,y-rx*0.6-38))
+    cap=lambda x,y,rx,ry:'<ellipse class="tw-halo" cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="url(#tw-glow)"/>'%(x,y-rx*0.3,rx*1.5,rx*1.2)+'<path class="tw-dome" d="M%.1f %.1f A%.1f %.1f 0 0 1 %.1f %.1f Z" fill="#f5a524"/><ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="#f8c46b"/><line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="#1d4686" stroke-width="4" stroke-linecap="round"/><circle class="tw-beacon" cx="%.1f" cy="%.1f" r="6" fill="#ff7a6b"/>'%(x-rx*0.75,y,rx*0.75,rx*0.6,x+rx*0.75,y,x,y,rx*0.75,ry*0.75,x,y-rx*0.6,x,y-rx*0.6-34,x,y-rx*0.6-38))
 cyl(11.6,0.4,0.8,2.0,0,cols=('#c9dcf3','#a9c5ea','#7fa3d6'),top='#e6f0f9',bands=[(0.5,0.3,'#ffffff'),(1.2,0.3,'#ffffff')])
 box(7.2,0,1.4,1.2,1.8,0,LT,extra=grid_y(7.2,0,1.4,1.2,0,1.8,2,2,'#ffffff'))
 # ローカル倉庫：低い建物と鍵の扉
@@ -204,7 +210,7 @@ pin(9.4,9.2,3.4,'作品の公園','ゲーム・拡張機能','/lab',col='#4fae5b
 rx,ry=P(4.8,6.9,0)
 add(4.8+6.9+0.4,'<ellipse cx="%.1f" cy="%.1f" rx="14" ry="6" fill="#000" opacity=".1"/><g class="tw-bot"><svg x="%.1f" y="%.1f" width="58" height="58" viewBox="262 165 276 236">%s</svg></g>'%(rx,ry,rx-29,ry-56,ROBOT_INNER))
 items.sort(key=lambda t:t[0])
-defs='<defs><filter id="tw-sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0b3f68" flood-opacity=".18"/></filter></defs>'
+defs='<defs><radialGradient id="tw-glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".95"/><stop offset=".45" stop-color="#ffc24d" stop-opacity=".45"/><stop offset="1" stop-color="#ffc24d" stop-opacity="0"/></radialGradient><filter id="tw-sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0b3f68" flood-opacity=".18"/></filter></defs>'
 back=cloud(700,640,1.4,.9)+cloud(1440,700,1.1,.9)+cloud(560,300,0.9,.8)
 front=cloud(1380,150,1.0)+cloud(820,120,0.8)+cloud(1250,800,1.3)+cloud(640,780,0.9)
 inner=defs+back+''.join(s_ for _,s_ in items)+front
