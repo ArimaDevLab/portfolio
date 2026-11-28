@@ -7,7 +7,7 @@ import SectionHead from "@/components/SectionHead";
 import ServiceRing from "@/components/ServiceRing";
 import { Robot } from "@/components/about/Doodles";
 import IllustFlow from "@/components/IllustFlow";
-import HeroShowcase, { type ShowItem } from "@/components/HeroShowcase";
+import TownHero from "@/components/TownHero";
 import RevealObserver from "@/components/RevealObserver";
 import { fmtDate, getNews, KIND_LABEL } from "@/lib/news";
 import { getMainWorks, getWork } from "@/lib/works";
@@ -18,12 +18,6 @@ export default function Home() {
   const works = getMainWorks();
   const news = getNews().slice(0, 3);
   const kindOf = new Map(site.heroSlides.map((h) => [h.slug, h]));
-  const showItems: ShowItem[] = site.heroSlides.flatMap((h) => {
-    const w = getWork(h.slug);
-    if (!w) return [];
-    return [{ key: w.slug, name: h.name, title: w.title, say: h.say, screen: h.screen ?? w.cover, href: w.link ?? `/works/${w.slug}`, external: Boolean(w.link) }];
-  });
-
   // プロダクト：kintone のものを上に大きく、そのほかは一覧で
   const kintone = works.filter((w) => w.tags.includes("kintone"));
   // つくったもの：トップは仕事のもの（kintone・ローカル・業務効率化）。それ以外は /lab
@@ -37,13 +31,12 @@ export default function Home() {
     name: pressSource.press.name, work: pressWork.name, href: pressWork.href, usage: pressWork.usage,
     article: "2026年11月9日のダイジェストニュースで、記事の見出しに",
   } : undefined;
-  const badges = site.hero.badges.map((b) => ({ ...b, big: b.big === "products" ? String(total + labCount) : b.big }));
 
   return (
     <main>
       <RevealObserver />
 
-      <HeroShowcase notice={site.hero.notice} headline={site.hero.headline} accent={site.hero.accent} lead={site.hero.lead} chips={site.hero.chips} badges={badges} items={showItems} />
+      <TownHero notice={site.hero.notice} headline={site.hero.headline} accent={site.hero.accent} lead={site.hero.lead} />
 
       <section id="service" className="section service">
         <div className="section-inner">
