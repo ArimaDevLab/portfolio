@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import { Robot } from "@/components/about/Doodles";
 
 const WORDS = ["企画する", "仕様を書く", "AIに任せる", "確かめる", "公開する", "運転が好きな"];
 
@@ -31,7 +31,7 @@ export default function AboutHero({ lead, name }: { lead: string; name: string }
     return () => window.clearTimeout(t);
   }, []);
 
-  // 写真をマウスの位置に合わせて少し傾ける
+  // ロボットの枠をマウスの位置に合わせて少し傾ける
   const onMove = (e: React.PointerEvent) => {
     const el = card.current;
     if (!el || e.pointerType !== "mouse") return;
@@ -68,8 +68,8 @@ export default function AboutHero({ lead, name }: { lead: string; name: string }
           <p className="ab-lead">{lead}</p>
         </div>
         <div className="ab-hero-visual" onPointerMove={onMove} onPointerLeave={onLeave}>
-          <div className="ab-photo" ref={card}>
-            <Image src="/profile.jpg" alt={`${name} 代表のプロフィール写真`} width={420} height={420} priority />
+          <div className="ab-photo is-robot" ref={card}>
+            <Robot className="ab-robot" />
             <span className="ab-photo-shine" aria-hidden="true" />
           </div>
         </div>

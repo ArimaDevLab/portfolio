@@ -540,3 +540,7 @@
   .ab-sk-cards { grid-template-columns: minmax(0, 1fr); }
   .ab-sk-stats b { font-size: 1.9rem; }
 }
+
+/* 顔写真の代わりのロボット */
+.ab-photo.is-robot { display: grid; place-items: center; background: radial-gradient(circle at 50% 40%, #ffffff 0%, var(--sky) 70%); }
+.ab-photo.is-robot .ab-robot { width: 66%; height: auto; margin-top: 4%; }
