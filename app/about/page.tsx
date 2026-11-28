@@ -5,6 +5,8 @@ import EasterEggs from "@/components/about/EasterEggs";
 import ContactBand from "@/components/ContactBand";
 import RevealObserver from "@/components/RevealObserver";
 import SectionHead from "@/components/SectionHead";
+import Link from "next/link";
+import { getWork } from "@/lib/works";
 import { site } from "@/site.config";
 import "./about.css";
 
@@ -14,6 +16,16 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+  const count = (cats: readonly { items: readonly { slug: string }[] }[]) =>
+    cats.reduce((n, c) => n + c.items.filter((i) => getWork(i.slug)).length, 0);
+  const total = count(site.productCategories) + count(site.labCategories);
+  const kintoneCount = count(site.productCategories.filter((c) => c.key === "kintone"));
+  const stats = [
+    { n: total, unit: "本", label: "公開・試作したプロダクト" },
+    { n: kintoneCount, unit: "本", label: "kintoneのプロダクト" },
+    { n: site.skills.places.n, unit: "か所", label: site.skills.places.label, note: site.skills.places.note },
+    { n: 1, unit: "回", label: "窓の杜で見出し掲載", hot: true },
+  ];
   return (
     <main className="ab">
       <RevealObserver />
@@ -43,32 +55,56 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section ab-ai">
+      <section className="section ab-sk">
         <div className="section-inner">
-          <SectionHead eyebrow="AI REVIEW" title="AIから見た、私" lead={site.aiView.from} />
-          <div className="ab-ai-q" data-reveal>
-            <span className="ab-ai-me">私</span>
-            <p>{site.aiView.question}</p>
-          </div>
-          <blockquote className="ab-ai-sum" data-reveal>
-            <p>{site.aiView.summary}</p>
-            <cite>— Claude（Anthropic）</cite>
-          </blockquote>
-          <ul className="ab-ai-list">
-            {site.aiView.items.map((it, i) => (
-              <li key={it.title} data-reveal style={{ "--k": i } as React.CSSProperties}>
-                <span className={`ab-ai-tag${it.tag === "強み" ? " s" : ""}`}>{it.tag}</span>
-                <h3>{it.title}</h3>
-                <p>{it.body}</p>
-                <small className="ab-ai-by">{it.by}が挙げた</small>
+          <SectionHead eyebrow="SKILLS" title="使っている道具と、それで作ったもの" lead={site.skills.lead} />
+          <ul className="ab-sk-stats">
+            {stats.map((st) => (
+              <li key={st.label} className={st.hot ? "o" : ""} data-reveal>
+                <b>{st.n}<small>{st.unit}</small></b>
+                <span>{st.label}</span>
+                {st.note && <em>{st.note}</em>}
               </li>
             ))}
           </ul>
-          <div className="ab-ai-aside" data-reveal>
-            <b>{site.aiView.aside.title}</b>
-            <p>{site.aiView.aside.body}</p>
+          {site.skills.groups.map((g) => (
+            <div key={g.en} className="ab-sk-grp">
+              <div className="ab-sk-gl"><span>{g.en}</span><b>{g.ja}</b></div>
+              <ul className="ab-sk-cards">
+                {g.tools.map((t) => {
+                  const made = t.works.flatMap((slug) => {
+                    const w = getWork(slug);
+                    return w ? [w] : [];
+                  });
+                  const badge = "badge" in t ? (t.badge === "kintone" ? `${kintoneCount}プロダクト` : t.badge) : undefined;
+                  return (
+                    <li key={t.name} className="ab-sk-card" data-reveal>
+                      <div className="ab-sk-head"><h3>{t.name}</h3>{badge && <span className="ab-sk-badge">{badge}</span>}</div>
+                      <p className="ab-sk-role">{t.role}</p>
+                      <p className="ab-sk-body">{t.body}</p>
+                      {made.length > 0 && (
+                        <div className="ab-sk-made">
+                          <span>これで作ったもの</span>
+                          <div className="ab-sk-th">
+                            {made.map((w) => (
+                              <Link key={w.slug} href={`/works/${w.slug}`} title={w.title}>
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img src={w.cover ?? "/og-2.jpg"} alt={w.title} loading="lazy" />
+                              </Link>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
+          <div className="ab-sk-grp also">
+            <div className="ab-sk-gl"><span>ALSO</span><b>そのほか</b></div>
+            <ul className="ab-sk-also">{site.skills.also.map((a) => <li key={a}>{a}</li>)}</ul>
           </div>
-          <p className="ab-ai-note">{site.aiView.note}</p>
         </div>
       </section>
 

@@ -180,21 +180,30 @@ export const site = {
   },
 
   // 私について：AI（Claude）に聞いた印象。いっしょに作業してきた中で見えたこと
-  aiView: {
-    question: "いっしょに作ってきて、私ってどんな人に見える？",
-    // いっしょに開発した4つのチャットの答えから、共通して出てきたことをまとめた
-    summary: "作ることが本当に好きで、使う人の小さな不安を先回りして消す人。判断は速いけれど丸投げはせず、作ったものを届けるところまで考え抜く。",
-    from: "kintone診断ツール・住所クリーナー・配信ツール・このポートフォリオ、4つの開発チャットに聞きました",
-    items: [
-      { tag: "人柄", title: "判断が速く、丸投げしない", body: "案を出すとすぐに選び、AIに任せた結果は必ず自分で確かめてから次へ進む。", by: "4つすべてのチャット" },
-      { tag: "人柄", title: "ミスを笑って、すぐ直す", body: "「やらかしてた（笑）」と認めて、言い訳せずに直しに行く。いっしょに作業していて気持ちがいい。", by: "3つのチャット" },
-      { tag: "強み", title: "使う人の不安を先回りする", body: "データを外に出さない、分からないことを「問題なし」と見せない、コメントが恥ずかしい人でも参加できる。手間がかかっても、使う人の側に立つ。", by: "2つのチャット" },
-      { tag: "強み", title: "AIをチームとして使う", body: "実装はClaude Code、相談とレビューは別のAI。役割を分けて、報告をうのみにせず確かめる。", by: "2つのチャット" },
-      { tag: "強み", title: "作って終わりにしない", body: "完成したら、紹介ページ・デモ動画・申し込みフォームへ。公開したあとも自分で触って直し続ける。", by: "3つのチャット" },
-      { tag: "強み", title: "ジャンルを問わず作りきる", body: "kintoneのプラグインから配信ツール、子ども向けのお絵かきまで、どれも動くところまで作りきる職人タイプ。", by: "2つのチャット" },
+  // 私について：使っている道具と、それで作ったもの（works は content/works のファイル名）
+  skills: {
+    lead: "「何が使えるか」より「何を作ったか」で見てもらえるよう、道具ごとに実際のプロダクトを並べました。",
+    places: { n: 5, label: "公開している場所", note: "Chrome・Edge・Twitch・Vercel・GitHub Pages" },
+    groups: [
+      { en: "BUILD", ja: "つくる", tools: [
+        { name: "Claude", role: "設計・実装・レビュー", body: "仕様を一緒に詰めて、コードとテストを書く相棒。ほぼすべてのプロダクトで使っています。", badge: "すべてのプロダクト", works: [] },
+        { name: "Gemini", role: "調べもの・画面の確認", body: "Claudeと使い分けて、調べものや画面のチェックに。", works: [] },
+        { name: "GitHub", role: "コード管理・公開", body: "すべてのコードを管理。GitHub Pagesでそのまま公開も。", works: ["ugoku-oekaki", "shizuku", "passbook-ocr"] },
+      ] },
+      { en: "SHIP", ja: "公開する", tools: [
+        { name: "Vercel", role: "Webアプリの公開", body: "Next.jsのサイトやWebアプリを公開。このサイトもVercelです。", works: ["penguin-town", "bridge-note", "pdf-seamless"] },
+        { name: "Supabase", role: "ログイン・データベース", body: "GitHubログインや、みんなの投稿を保存する仕組みに。", works: ["bridge-note", "onstayly"] },
+      ] },
+      { en: "WORK", ja: "業務をつくる", tools: [
+        { name: "kintone", role: "JSカスタマイズ・プラグイン・REST API", body: "画面の改修から、プラグイン、外部連携、環境全体の診断ツールまで。", badge: "kintone", works: ["address-cleaner", "similar-records", "pdf-compare-viewer", "kintone-redact"] },
+      ] },
+      { en: "CONNECT", ja: "つなぐ・申請する", tools: [
+        { name: "Chrome ウェブストア", role: "拡張機能の公開と審査", body: "権限の説明やプライバシーポリシーも自分で用意して公開。", badge: "3本公開", works: ["trend-watcher", "tabless-search", "boxlate"] },
+        { name: "Edge アドオン", role: "Edge版の公開", body: "Chrome版をEdgeにも展開。", badge: "2本公開", works: ["trend-watcher", "tabless-search"] },
+        { name: "Twitch API", role: "配信向けの拡張・ツール", body: "開発者登録して、チャットや配信画面と連携。", works: ["twitch-avatar", "boxlate", "futarchy-snake"] },
+      ] },
     ],
-    aside: { title: "AIたちから一言", body: "深夜や早朝のメッセージがかなり多いそうです。熱中できるのは強みですが、ほどほどに休みます（笑）。" },
-    note: "Claude（AnthropicのAI）に、実際にいっしょに開発したやり取りをもとに答えてもらった内容を、短くまとめています。",
+    also: ["OCR・文字起こしのローカル処理", "プライバシーポリシー・利用規約の作成", "使い方ガイド・マニュアル作り", "SVGイラスト・アイコン", "Next.js / TypeScript"],
   },
 
   // 料金ページ（/pricing）。金額は税別
