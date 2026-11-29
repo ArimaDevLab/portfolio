@@ -23,57 +23,71 @@ const ICONS: Record<string, React.ReactNode> = {
   "kintone-redact": (<><rect x="5" y="3.5" width="14" height="17" rx="2" /><path d="M8 8h8" /><rect x="8" y="11" width="8" height="3" rx="0.5" fill="currentColor" /><path d="M8 17h5" /></>),
 };
 
-/** 手作業（BEFORE）が、プロダクトでどう変わるか（AFTER） */
+// タイルの大きさと見せ方。書いていないものは小さいタイル
+type Look = { size: "hero" | "metric" | "zero" | "wide" | "small"; tone?: "mint" | "lilac"; shot?: string; big?: string; unit?: string; lines?: string[] };
+const LOOKS: Record<string, Look> = {
+  "kintone-check": { size: "hero", shot: "/works/kintone-check-summary.png", lines: ["全アプリを", "一括チェック"] },
+  "address-cleaner": { size: "metric" },
+  "pdf-compare-viewer": { size: "zero", big: "0", unit: "回のダウンロード" },
+  "kintone-business-days": { size: "small", tone: "mint" },
+  "kintone-cross-search": { size: "small", tone: "lilac" },
+  "kintone-redact": { size: "wide" },
+};
+// 並び順（大きいタイルが組み合わさるように）
+const ORDER = ["kintone-check", "address-cleaner", "pdf-compare-viewer", "similar-records", "kintone-business-days", "record-expiry", "kintone-cross-search", "kintone-redact"];
+
+/** 手作業（BEFORE）が、プロダクトでどう変わるか（AFTER）を、大小のタイルで並べる */
 export default function BeforeAfter({ items }: { items: BA[] }) {
   const used = KINDS.filter((k) => items.some((x) => kindKey(x.kind) === k.key));
+  const rank = (slug: string) => { const i = ORDER.indexOf(slug); return i < 0 ? 99 : i; };
+  const sorted = [...items].sort((a, b) => rank(a.slug) - rank(b.slug));
   return (
     <>
       <p className="ba-legend" data-reveal>
         <span>種類</span>
         {used.map((k) => <span key={k.key} className={`ba-chip k-${k.key}`}>{k.label}</span>)}
       </p>
-      <ul className="ba-list">
-        {items.map((x, i) => {
+      <ul className="bt-grid">
+        {sorted.map((x, i) => {
           const k = kindKey(x.kind);
+          const look = LOOKS[x.slug] ?? { size: "small" as const };
           const [amount, time] = x.metric?.split("|") ?? [];
+          const showBefore = look.size !== "small";
           return (
-            <li key={x.slug} data-reveal style={{ "--i": i } as React.CSSProperties}>
-              <Link href={`/works/${x.slug}`} className={`ba-card k-${k}`}>
-                <span className="ba-head">
-                  <span className="ba-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24">{ICONS[x.slug] ?? ICONS["address-cleaner"]}</svg>
+            <li key={x.slug} className={`bt bt-${look.size}${look.tone ? ` bt-${look.tone}` : ""}`} data-reveal style={{ "--i": i } as React.CSSProperties}>
+              <Link href={`/works/${x.slug}`} className="bt-link">
+                <span className="bt-head">
+                  <span className="bt-icon" aria-hidden="true"><svg viewBox="0 0 24 24">{ICONS[x.slug] ?? ICONS["address-cleaner"]}</svg></span>
+                  <span className={`ba-chip k-${k}`}>{x.kind}</span>
+                  <span className="bt-name">{x.name}</span>
+                </span>
+                {showBefore && <span className="bt-before"><span className="sr">いままで：</span>{x.before}</span>}
+                {look.size === "metric" && amount ? (
+                  <span className="bt-metric">
+                    <b>{amount}</b><i aria-hidden="true">→</i><b>{time}</b>
+                    <small>テスト用kintoneでの実測</small>
                   </span>
-                  <span>
-                    <span className={`ba-chip k-${k}`}>{x.kind}</span>
-                    <span className="ba-name">{x.name}</span>
-                  </span>
-                </span>
-
-                <span className="ba-before">
-                  <span className="ba-tag">BEFORE</span>
-                  <span className="ba-text">{x.before}</span>
-                </span>
-                <span className="ba-arrow" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path d="M12 6v12M7 13l5 5 5-5" /></svg>
-                </span>
-                <span className="ba-after">
-                  {/* AFTER の「！」を表す集中線 */}
-                  <svg className="ba-burst" viewBox="0 0 60 40" aria-hidden="true">
-                    <path d="M8 30L2 26M14 22L7 13M24 17L22 5M34 17L37 5M43 22L51 13" />
-                  </svg>
-                  <span className="ba-tag">AFTER</span>
-                  <span className="ba-text">{x.after}</span>
-                  {(amount || x.win) && (
-                    <span className="ba-win">
-                      {amount ? (<><b>{amount}</b>を<b>{time}</b><small>テスト用kintoneでの実測</small></>) : <b>{x.win}</b>}
-                    </span>
-                  )}
-                </span>
-                <span className="ba-more">詳しく見る</span>
+                ) : look.size === "zero" && look.big ? (
+                  <span className="bt-zero"><b>{look.big}</b><span>{look.unit}</span></span>
+                ) : (
+                  <span className="bt-win">{look.lines ? look.lines.map((l) => <span key={l} className="bt-line">{l}</span>) : (x.win ?? x.after)}</span>
+                )}
+                {look.size !== "small" && <span className="bt-after">{x.after}</span>}
+                {look.shot && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img className="bt-shot" src={look.shot} alt="" loading="lazy" />
+                )}
+                <span className="bt-more" aria-hidden="true">→</span>
               </Link>
             </li>
           );
         })}
+        <li className="bt bt-cta" data-reveal style={{ "--i": sorted.length } as React.CSSProperties}>
+          <Link href="/contact" className="bt-link">
+            <span className="bt-cta-text">あなたの職場の手作業も、<br />こう変えられるかもしれません</span>
+            <span className="bt-cta-btn">無料で相談する →</span>
+          </Link>
+        </li>
       </ul>
     </>
   );

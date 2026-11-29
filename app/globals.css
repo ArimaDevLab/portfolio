@@ -1982,3 +1982,87 @@ img { max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   .tw-rise, .tw-drop, .tw-pop, .tw-cars { animation: none; }
 }
+
+/* ---------- BEFORE / AFTER：紺の背景に、大小のタイル（components/BeforeAfter.tsx） ---------- */
+/* 「進め方」から「手作業が、こう変わる」までを、ひと続きの夜にする。入口と出口はグラデーションでつなぐ */
+.process { background: linear-gradient(180deg, var(--mist) 0, var(--deep) clamp(160px, 16vw, 240px), var(--deep) 100%); padding-top: calc(clamp(72px, 10vw, 128px) + clamp(80px, 9vw, 140px)); }
+.change { position: relative; background: linear-gradient(180deg, var(--deep) 0, var(--deep) calc(100% - clamp(160px, 16vw, 240px)), var(--white) 100%); padding-top: clamp(56px, 7vw, 96px); padding-bottom: calc(clamp(72px, 10vw, 128px) + clamp(80px, 9vw, 140px)); }
+.change::before { content: ""; position: absolute; top: 0; left: 50%; width: min(1200px, calc(100% - 48px)); height: 1px; transform: translateX(-50%); background: rgba(255, 255, 255, 0.14); }
+.change .ba-legend { color: #8fa6bd; }
+
+.bt-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(190px, auto); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.bt { position: relative; min-width: 0; }
+.bt-link { --glow: #1f6fb8; position: relative; isolation: isolate; display: flex; flex-direction: column; height: 100%; padding: 22px 24px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; background: rgba(255, 255, 255, 0.05); color: var(--white); text-decoration: none; transition: transform 0.25s, border-color 0.25s, background 0.25s; }
+/* タイルの奥でぼんやり光る色 */
+.bt-link::before { content: ""; position: absolute; z-index: -1; top: -90px; right: -90px; width: 260px; height: 260px; border-radius: 50%; background: var(--glow); filter: blur(46px); opacity: 0.5; transition: opacity 0.3s, transform 0.4s; }
+.bt-link:hover { transform: translateY(-3px); border-color: rgba(255, 255, 255, 0.24); background: rgba(255, 255, 255, 0.08); }
+.bt-link:hover::before { opacity: 0.75; transform: scale(1.12); }
+.bt-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.bt-head { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.bt-icon { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(255, 255, 255, 0.1); color: #d6e6f5; }
+.bt-icon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.bt-name { font-size: 0.98rem; font-weight: 800; color: #d6e6f5; }
+.bt-before { position: relative; z-index: 2; margin-top: 10px; font-size: 0.78rem; line-height: 1.65; color: #7d95ad; text-decoration: line-through; text-decoration-color: rgba(224, 107, 91, 0.9); }
+.bt-win { position: relative; z-index: 2; margin-top: auto; padding-top: 16px; font-size: 1.4rem; font-weight: 900; line-height: 1.35; color: var(--white); }
+.bt-after { position: relative; z-index: 2; margin-top: 8px; font-size: 0.8rem; line-height: 1.7; color: #a9c1d8; }
+.bt-more { position: absolute; right: 20px; bottom: 16px; z-index: 2; color: var(--accent); font-weight: 900; opacity: 0; transform: translateX(-4px); transition: opacity 0.2s, transform 0.2s; }
+.bt-link:hover .bt-more { opacity: 1; transform: none; }
+
+/* 大：ガバナンス診断（画面のスクリーンショット付き） */
+.bt-hero { grid-column: span 2; grid-row: span 2; }
+.bt-hero .bt-link { background: linear-gradient(150deg, #13426b, #0d2f50); }
+.bt-hero .bt-before { max-width: 46%; }
+.bt-hero .bt-win { max-width: 50%; font-size: clamp(1.7rem, 2.6vw, 2.3rem); }
+.bt-hero .bt-after { max-width: 44%; }
+.bt-shot { position: absolute; z-index: 1; right: -70px; bottom: -50px; width: 54%; border-radius: 12px; transform: rotate(-4deg); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5); opacity: 0.92; transition: transform 0.4s; }
+.bt-hero .bt-link:hover .bt-shot { transform: rotate(-2deg) translateY(-6px); }
+
+/* 横長：住所クリーナー（数字） */
+.bt-metric { grid-column: span 2; }
+.bt-metric .bt-link { --glow: #f5a524; }
+.bt .bt-metric { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: auto; padding-top: 12px; }
+.bt .bt-metric b { font-family: var(--display); font-size: clamp(2rem, 3.4vw, 2.9rem); font-weight: 800; line-height: 1; color: var(--accent); white-space: nowrap; }
+.bt .bt-metric i { font-style: normal; font-size: 1.6rem; color: #7d95ad; }
+.bt .bt-metric small { font-size: 0.72rem; color: #8fa6bd; }
+
+/* 縦長：PDF比較（光る 0） */
+.bt-zero { grid-row: span 2; }
+.bt-zero .bt-link { --glow: #5fb2ff; }
+.bt .bt-zero { position: relative; z-index: 2; display: block; margin-top: auto; }
+.bt .bt-zero b { display: block; font-family: var(--display); font-size: clamp(6rem, 11vw, 10rem); font-weight: 800; line-height: 0.88; color: #5fb2ff; text-shadow: 0 0 40px rgba(95, 178, 255, 0.6); }
+.bt .bt-zero span { font-size: 1.1rem; font-weight: 900; }
+
+/* 横長：黒塗り添付 */
+.bt-wide { grid-column: span 2; }
+.bt-wide .bt-link { --glow: #5fa3df; }
+.bt-wide .bt-win { padding-top: 10px; }
+
+/* 小タイルの光の色 */
+.bt-small .bt-link { --glow: #5fa3df; }
+.bt-mint .bt-link { --glow: #4fae5b; }
+.bt-lilac .bt-link { --glow: #9b7be0; }
+.bt-small:nth-child(6) .bt-link { --glow: #ff7a6b; }
+
+/* 相談への入口 */
+.bt-cta { grid-column: span 2; }
+.bt-cta .bt-link { justify-content: center; border: 0; background: var(--accent); color: var(--accent-ink); }
+.bt-cta .bt-link::before { display: none; }
+.bt-cta .bt-link:hover { background: #ffb53d; }
+.bt-cta-text { font-size: clamp(1.15rem, 1.8vw, 1.45rem); font-weight: 900; line-height: 1.5; }
+.bt-cta-btn { align-self: flex-start; margin-top: 14px; padding: 10px 20px; border-radius: 999px; background: var(--accent-ink); color: var(--white); font-size: 0.88rem; font-weight: 800; }
+
+@media (max-width: 1000px) {
+  .bt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bt-hero { grid-row: span 1; }
+  .bt-hero .bt-link { min-height: 340px; }
+}
+@media (max-width: 560px) {
+  .bt-grid { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; }
+  .bt-hero, .bt-metric, .bt-wide, .bt-cta { grid-column: auto; }
+  .bt-zero { grid-row: auto; }
+  .bt-link { min-height: 160px; }
+  .bt-hero .bt-before, .bt-hero .bt-win, .bt-hero .bt-after { max-width: none; }
+  .bt-shot { position: relative; right: auto; bottom: auto; width: 100%; margin-top: 16px; transform: none; }
+  .bt .bt-zero b { font-size: 6rem; }
+}
+.bt-line { display: block; white-space: nowrap; }
