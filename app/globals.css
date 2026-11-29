@@ -1898,9 +1898,10 @@ img { max-width: 100%; }
 }
 
 /* ===== ファーストビュー：浮島の街（components/TownHero.tsx、絵は scripts/town.py で生成） ===== */
-.tw { --twh: clamp(640px, calc(100svh - 72px), 920px); --tww: max(calc(var(--twh) * 16 / 9), 85vw); position: relative; overflow: hidden; height: var(--twh); background: linear-gradient(180deg, #cfeaf9 0%, #e3f3fc 60%, #eef8fd 100%); border-bottom: 1px solid var(--line); }
+.tw { --twh: clamp(640px, calc(100svh - 72px), 920px); --tww: max(calc(var(--twh) * 16 / 9 * 1.14), 100vw); position: relative; overflow: hidden; height: var(--twh); background: linear-gradient(180deg, #cfeaf9 0%, #e3f3fc 60%, #eef8fd 100%); border-bottom: 1px solid var(--line); }
 .tw-stage { position: absolute; inset: 0; }
-.tw-svg { position: absolute; display: block; width: var(--tww); height: calc(var(--tww) * 9 / 16); left: calc(68vw - var(--tww) * 0.625); top: calc((var(--twh) - var(--tww) * 9 / 16) / 2); font-family: inherit; }
+/* 島の中心（絵の横 66%・縦 59%）が、画面の横 68%・縦 64% に来るように置く */
+.tw-svg { position: absolute; display: block; width: var(--tww); height: calc(var(--tww) * 9 / 16); left: calc(68vw - var(--tww) * 0.6625); top: calc(var(--twh) * 0.645 - var(--tww) * 9 / 16 * 0.587); font-family: inherit; }
 .tw-fade { position: absolute; top: 0; bottom: 0; left: 0; width: min(62%, 860px); background: linear-gradient(90deg, rgba(232, 245, 253, 1) 0%, rgba(232, 245, 253, 0.94) 60%, rgba(232, 245, 253, 0) 100%); pointer-events: none; }
 .tw-inner { position: relative; z-index: 2; height: 100%; max-width: 1360px; margin: 0 auto; padding: 0 clamp(24px, 5vw, 80px); display: flex; align-items: center; pointer-events: none; }
 .tw-text { max-width: 600px; pointer-events: auto; }
@@ -1967,4 +1968,17 @@ img { max-width: 100%; }
 .tw.is-paused .tw-win, .tw.is-paused .tw-halo, .tw.is-paused .tw-dome, .tw.is-paused .tw-beacon { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
   .tw-win, .tw-halo, .tw-dome, .tw-beacon { animation: none; }
+}
+
+/* 最初の表示：島がせり上がり、建物が上から降ってきて、最後にピンが出る */
+.tw-rise { animation: tw-rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes tw-rise { from { opacity: 0; transform: translateY(70px); } }
+.tw-drop { animation: tw-drop 0.75s cubic-bezier(0.34, 1.45, 0.55, 1) both; }
+@keyframes tw-drop { from { opacity: 0; transform: translateY(-460px); } 40% { opacity: 1; } }
+.tw-pop { animation: tw-pop 0.5s cubic-bezier(0.34, 1.6, 0.6, 1) both; }
+@keyframes tw-pop { from { opacity: 0; transform: translateY(-34px); } }
+.tw-cars { animation: tw-fadein 0.8s 2.2s both; }
+@keyframes tw-fadein { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .tw-rise, .tw-drop, .tw-pop, .tw-cars { animation: none; }
 }
