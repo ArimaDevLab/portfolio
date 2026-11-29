@@ -2066,3 +2066,10 @@ img { max-width: 100%; }
   .bt .bt-zero b { font-size: 6rem; }
 }
 .bt-line { display: block; white-space: nowrap; }
+
+/* 見出しと道路が重ならないように：明るい背景を広げ、文字に白いふちを付ける */
+@media (min-width: 821px) {
+  .tw-fade { width: min(70%, 980px); background: linear-gradient(90deg, #e8f5fd 0%, #e8f5fd 58%, rgba(232, 245, 253, 0.85) 72%, rgba(232, 245, 253, 0) 100%); }
+  .tw h1 > span, .tw-mark { -webkit-text-stroke: 10px #eef8fd; paint-order: stroke fill; }
+  .tw h1 > span, .tw-lead { text-shadow: 0 0 2px #e8f5fd, 0 0 10px #e8f5fd, 0 0 18px #e8f5fd, 0 0 28px #e8f5fd; }
+}
