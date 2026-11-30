@@ -59,6 +59,7 @@ export const site = {
       { slug: "ai-subtitle", name: "AI字幕・文字起こし" },
     ] },
     { key: "work", label: "業務効率化", lead: "書類やデータの手作業を減らす", items: [
+      { slug: "hojokin-alert", name: "補助金アラート", isNew: true },
       { slug: "jp-address-api", name: "住所正規化・英語表記API" },
       { slug: "shido-note", name: "指導ノート" },
     ] },
