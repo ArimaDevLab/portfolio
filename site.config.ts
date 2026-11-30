@@ -78,6 +78,7 @@ export const site = {
       { slug: "twitch-avatar", name: "Twitchアバター" },
     ] },
     { key: "play", label: "ゲーム・知育", lead: "子どもと、だれかと、ひとりでも", items: [
+      { slug: "heya-timer", name: "へやタイマー", isNew: true },
       { slug: "penguin-town", name: "ペンギンタウン", isNew: true },
       { slug: "shizuku", name: "しずくのおうち時間", isNew: true },
       { slug: "ugoku-oekaki", name: "うごく！おえかき", isNew: true },
