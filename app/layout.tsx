@@ -10,6 +10,8 @@ const siteUrl = process.env.VERCEL ? "https://arima-dev-lab.vercel.app" : "http:
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  // Google Search Console の所有権の確認（https://arima-dev-lab.vercel.app/）
+  verification: { google: "qJ_5HB9TuQGf3IvS8xE0fx7sOgwaDUC0jgwXiLsRw_c" },
   title: site.title,
   description: site.description,
   // SNSやチャットにリンクを貼ったときに出るカード
