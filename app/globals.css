@@ -1943,6 +1943,31 @@ img { max-width: 100%; }
   .tw-pause { display: none; }
 }
 
+/* 掲載帯：窓の杜などに紹介された作品が横に流れる */
+.tw-press { position: absolute; left: 0; right: 0; bottom: 20px; z-index: 3; display: flex; align-items: stretch; height: 64px; background: rgba(255, 255, 255, 0.94); border-top: 1px solid #d9e6f2; border-bottom: 1px solid #d9e6f2; }
+.tw-press-label { flex: none; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 190px; padding: 0 28px 0 max(24px, calc((100% - 1200px) / 2)); background: var(--navy); color: #fff; }
+.tw-press-label span { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; color: #f5a623; }
+.tw-press-label strong { font-size: 0.95rem; font-weight: 900; }
+.tw-press-view { position: relative; flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 48px, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(90deg, transparent, #000 48px, #000 calc(100% - 48px), transparent); }
+.tw-press-track { display: flex; align-items: center; width: max-content; height: 100%; margin: 0; padding: 0; list-style: none; animation: tw-press 30s linear infinite; }
+.tw-press-view:hover .tw-press-track, .tw-press:focus-within .tw-press-track, .tw.is-paused .tw-press-track { animation-play-state: paused; }
+.tw-press-chip { display: flex; align-items: center; gap: 12px; margin-right: 16px; padding: 8px 18px 8px 8px; background: #fff; border: 1px solid #d9e6f2; border-radius: 999px; text-decoration: none; color: var(--navy); white-space: nowrap; }
+.tw-press-chip:hover { border-color: var(--blue); }
+.tw-press-chip img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 1px solid #d9e6f2; }
+.tw-press-chip span { display: flex; flex-direction: column; line-height: 1.25; }
+.tw-press-chip b { font-size: 0.95rem; font-weight: 900; }
+.tw-press-chip small { font-size: 0.7rem; color: #4a6378; }
+@keyframes tw-press { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .tw-press-track { animation: none; } }
+.tw-pause { bottom: 92px; }
+@media (max-width: 820px) {
+  .tw-press { position: relative; order: 3; bottom: auto; margin-top: 12px; height: 56px; }
+  .tw-press-label { min-width: 0; padding: 0 14px; }
+  .tw-press-label span { display: none; }
+  .tw-press-label strong { font-size: 0.78rem; max-width: 7em; line-height: 1.3; }
+  .tw-pause { bottom: 74px; }
+}
+
 /* スマホ・縦長：見出しを上、街を下に */
 @media (max-width: 820px) {
   .tw { height: auto; display: flex; flex-direction: column; }
@@ -1953,7 +1978,7 @@ img { max-width: 100%; }
   .tw-fade { display: none; }
   .tw-stage { position: relative; height: 82vw; overflow: hidden; margin-top: 8px; }
   .tw-svg { width: 175vw; height: calc(175vw * 9 / 16); left: -60vw; top: -8vw; }
-  .tw-pause { bottom: 10px; right: 12px; }
+  .tw-pause { bottom: 74px; right: 12px; }
 }
 
 /* 灯り：工房の窓がぽつぽつ灯り、ラボの半球がふわっと光る */

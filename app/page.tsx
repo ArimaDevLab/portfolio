@@ -10,7 +10,7 @@ import IllustFlow from "@/components/IllustFlow";
 import TownHero from "@/components/TownHero";
 import RevealObserver from "@/components/RevealObserver";
 import { fmtDate, getNews, KIND_LABEL } from "@/lib/news";
-import { getMainWorks, getWork } from "@/lib/works";
+import { getMainWorks, getWork, getWorks } from "@/lib/works";
 import { site } from "@/site.config";
 
 
@@ -32,11 +32,22 @@ export default function Home() {
     article: "2026年11月9日のダイジェストニュースで、記事の見出しに",
   } : undefined;
 
+  // ファーストビューの帯：press（窓の杜など）が付いた作品を自動で並べる
+  const featured = getWorks()
+    .filter((w) => w.press)
+    .map((w) => ({
+      slug: w.slug,
+      name: w.title.match(/（([^）]+)）\s*$/)?.[1] ?? w.title,
+      sub: w.tags[0] ?? "",
+      img: w.cover,
+      press: w.press!.name,
+    }));
+
   return (
     <main>
       <RevealObserver />
 
-      <TownHero notice={site.hero.notice} headline={site.hero.headline} accent={site.hero.accent} lead={site.hero.lead} />
+      <TownHero notice={site.hero.notice} headline={site.hero.headline} accent={site.hero.accent} lead={site.hero.lead} featured={featured} />
 
       <section id="service" className="section service">
         <div className="section-inner">
