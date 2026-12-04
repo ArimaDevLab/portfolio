@@ -7,6 +7,8 @@ edge: "https://microsoftedge.microsoft.com/addons/detail/seamless-region-search/
 url: "https://chromewebstore.google.com/detail/seamless-region-search/ijfanfmkkahbkpnnmelmloddfihfpmkj"
 tags: ["ブラウザ拡張", "検索"]
 order: 15
+press: "窓の杜"
+press_url: "https://forest.watch.impress.co.jp/docs/digest/2161796.html"
 draft: false
 ---
 

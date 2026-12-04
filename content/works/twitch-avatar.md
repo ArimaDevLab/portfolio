@@ -8,6 +8,8 @@ url: "https://dashboard.twitch.tv/extensions/pbys5138yw5bdact10r99ufoh35iwa-0.0.
 tags: ["Twitch", "配信"]
 order: 12
 hobby: true
+press: "窓の杜"
+press_url: "https://forest.watch.impress.co.jp/docs/digest/2157609.html"
 draft: false
 ---
 

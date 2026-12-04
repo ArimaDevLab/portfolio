@@ -6,6 +6,8 @@ cover: /works/boxlate.png
 url: "https://chromewebstore.google.com/detail/boxlate-%E2%80%93-live-chat-trans/bhfcbdikfkcojpgicpoeinjdfhoggblf"
 tags: ["ブラウザ拡張", "翻訳", "配信"]
 hobby: true
+press: "窓の杜"
+press_url: "https://forest.watch.impress.co.jp/docs/digest/2161796.html"
 draft: false
 ---
 
