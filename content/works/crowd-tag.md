@@ -4,14 +4,14 @@ date: 2026-10-21
 summary: "人ごみに紛れて逃げるか、紛れた相手を見抜くか。ショッピングモールが舞台のブラウザ向けステルスゲーム。"
 cover: /works/crowd-tag.jpg
 image: /works/crowd-tag-key.jpg
-url: "https://arimadev.itch.io/crowd-tag"
+url: "https://arimadevlab.github.io/crowd_tag/"
 tags: ["ゲーム", "ブラウザ"]
 order: 15
 hobby: true
 draft: false
 ---
 
-見た目がそっくりな人ごみの中に、一人だけ本物のプレイヤーが紛れている。逃げる側は人ごみに溶け込み、追う側はそのわずかな違和感を見抜く、2Dのステルスゲームです。ブラウザでそのまま遊べ、スマホにも対応しています。itch.io で公開しています。
+見た目がそっくりな人ごみの中に、一人だけ本物のプレイヤーが紛れている。逃げる側は人ごみに溶け込み、追う側はそのわずかな違和感を見抜く、2Dのステルスゲームです。ブラウザでそのまま遊べ、スマホにも対応しています。GitHub Pages で公開しています。
 
 <video src="/works/crowd-tag-play.mp4" poster="/works/crowd-tag-play-poster.jpg" autoplay muted loop playsinline aria-label="追う側が人ごみの中の一人に目をつけて追いかけるプレイ画面"></video>
 
