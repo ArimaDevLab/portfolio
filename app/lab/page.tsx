@@ -27,7 +27,7 @@ export default function LabPage() {
       <RevealObserver />
       <section className="lab-hero">
         <div className="section-inner">
-          <SectionHead eyebrow="LAB" title="作品集" lead="ブラウザ拡張、配信ツール、子どもと遊べるゲームなど、仕事の外で作ったものです。どれも無料で公開しています。" />
+          <SectionHead eyebrow="LAB" title="作品集" lead="ブラウザ拡張、配信ツール、子どもと遊べるゲームなど、仕事の外で作ったものです。ツールやゲームは無料で公開しています（運用サービスのみ有料です）。" />
         </div>
       </section>
       <section className="section works lab-body">

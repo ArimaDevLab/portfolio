@@ -87,6 +87,9 @@ export const site = {
       { slug: "onstayly", name: "いるだけの町" },
       { slug: "crowd-tag", name: "Crowd Tag" },
     ] },
+    { key: "service", label: "運用サービス", lead: "ツールではなく、続けて支える仕事", items: [
+      { slug: "gielve", name: "ジエルブ（歯科医院向け）", isNew: true },
+    ] },
   ],
   contactFormEndpoint: "https://formspree.io/f/mkjjeybd",
 
@@ -154,6 +157,7 @@ export const site = {
     body: [
       "kintoneを中心に、企画・仕様設計・品質確認・公開を担当するプロダクトマネージャーです。「こういうものがほしい」という段階からご一緒し、誰の何を解決するのかを整理して、仕様に落とし込みます。",
       "実装にはAI（Claude Code）を活用しています。先に仕様とテストを用意してから任せるので、速さと品質を両立できます。これまでのツールやサービスは、すべて企画から公開まで自分で担当してきました。",
+      "最近は、歯科医院向けのGoogleマップ運用サービス「ジエルブ」も始めました。ツールをつくるだけでなく、続けて支える仕事にも広げています。",
     ],
   },
 
