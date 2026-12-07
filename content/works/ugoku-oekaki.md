@@ -6,6 +6,8 @@ cover: /works/oekaki2.png
 url: "https://arimadevlab.github.io/ugoku-oekaki/"
 tags: ["Webアプリ", "子ども向け"]
 hobby: true
+press: "窓の杜"
+press_url: "https://forest.watch.impress.co.jp/docs/digest/2162629.html"
 draft: false
 ---
 

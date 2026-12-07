@@ -6,6 +6,8 @@ cover: /works/penguin-town.jpg
 url: "https://penguin-island.vercel.app/"
 tags: ["ゲーム", "3D", "無料"]
 hobby: true
+press: "窓の杜"
+press_url: "https://forest.watch.impress.co.jp/docs/digest/2162629.html"
 draft: false
 ---
 

@@ -6,6 +6,8 @@ cover: /works/shizuku-cover.png
 url: "https://arimadevlab.github.io/shizuku-arai/"
 tags: ["ゲーム", "くらし", "無料"]
 hobby: true
+press: "窓の杜"
+press_url: "https://forest.watch.impress.co.jp/docs/digest/2162629.html"
 draft: false
 ---
 

@@ -25,7 +25,7 @@ export default function Home() {
   const lab = buildCategories(site.labCategories);
   const labCount = countItems(lab);
   const total = countItems(categories);
-  const pressWork = [...categories, ...lab].flatMap((c) => c.items).find((i) => i.press);
+  const pressWork = [...categories, ...lab].flatMap((c) => c.items).find((i) => getWork(i.slug)?.press?.headline);
   const pressSource = pressWork ? getWork(pressWork.slug) : undefined;
   const pressHighlight = pressWork && pressSource?.press ? {
     name: pressSource.press.name, work: pressWork.name, href: pressWork.href, usage: pressWork.usage,
@@ -35,6 +35,7 @@ export default function Home() {
   // ファーストビューの帯：press（窓の杜など）が付いた作品を自動で並べる
   const featured = getWorks()
     .filter((w) => w.press)
+    .sort((a, b) => Number(!!b.press?.headline) - Number(!!a.press?.headline))
     .map((w) => ({
       slug: w.slug,
       name: w.title.match(/（([^）]+)）\s*$/)?.[1] ?? w.title,

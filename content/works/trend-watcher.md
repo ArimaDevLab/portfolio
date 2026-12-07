@@ -10,6 +10,7 @@ press: "窓の杜"
 usage: "1週間で 約75人が利用中"
 edge: "https://microsoftedge.microsoft.com/addons/detail/trend-watcher/agocajbfapnbahdcgeahbnlaopfbelei"
 press_url: "https://forest.watch.impress.co.jp/docs/digest/2154936.html"
+press_headline: true
 draft: false
 ---
 

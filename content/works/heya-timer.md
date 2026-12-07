@@ -6,6 +6,8 @@ cover: /works/heya-cover.png
 url: "https://arimadevlab.github.io/heya-timer/"
 tags: ["ゲーム", "集中タイマー", "無料"]
 hobby: true
+press: "窓の杜"
+press_url: "https://forest.watch.impress.co.jp/docs/digest/2162629.html"
 draft: false
 ---
 

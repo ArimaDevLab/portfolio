@@ -8,6 +8,8 @@ url: "https://arimadevlab.github.io/pasha-copy/"
 guide: "https://arimadevlab.github.io/pasha-copy/guide.html"
 tags: ["OCR", "個人情報の黒塗り", "ローカル処理", "無料"]
 order: 16
+press: "窓の杜"
+press_url: "https://forest.watch.impress.co.jp/docs/digest/2162629.html"
 draft: false
 ---
 
