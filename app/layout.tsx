@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site } from "@/site.config";
 import { Robot } from "@/components/about/Doodles";
+import MobileMenu from "@/components/MobileMenu";
 import "./globals.css";
 
 // 公開しているURL（シェア画像などの絶対URLに使う。手元で動かすときは仮のURL）
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 相談する
               </Link>
             </span>
+            <MobileMenu items={nav} />
           </div>
         </header>
         {children}

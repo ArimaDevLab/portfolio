@@ -70,6 +70,35 @@ export default function PricingPage() {
         </div>
       </section>
 
+      <section className="section pr-prod" id="products">
+        <div className="section-inner">
+          <h2 className="pr-h2">プラグイン・製品の料金</h2>
+          <p className="pr-sub">お客さまごとに作る開発のほかに、すぐ使える製品も用意しています。</p>
+          {p.products.map((pd) => (
+            <article key={pd.key} className="pr-prodcard">
+              <div className="pr-prodhead">
+                <h3>{pd.name}</h3>
+                {pd.soon && <span className="pr-soon">Coming soon</span>}
+              </div>
+              <p className="pr-body">{pd.lead}</p>
+              <div className="pr-prodplans">
+                {pd.plans.map((pl) => (
+                  <div key={pl.name} className={`pr-pp${"main" in pl && pl.main ? " main" : ""}`}>
+                    <b>{pl.name}</b>
+                    <p className="pr-price sm">{pl.price}{pl.unit && <small>{pl.unit}</small>}</p>
+                    <span>{pl.limit}</span>
+                    {"sub" in pl && pl.sub && <small>{pl.sub}</small>}
+                  </div>
+                ))}
+              </div>
+              <p className="pr-prodopt"><b>オプション</b>{pd.options}</p>
+              <p className="pr-small">{pd.note}</p>
+              <Link className="pr-link" href={pd.href}>{pd.name}の紹介ページへ →</Link>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <section className="section pr-care">
         <div className="section-inner">
           <h2 className="pr-h2">作ったあとも、相談できる窓口を。</h2>

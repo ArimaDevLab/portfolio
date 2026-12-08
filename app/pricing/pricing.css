@@ -66,3 +66,18 @@
   .pr-mon { flex-wrap: wrap; justify-content: center; border-radius: 16px; }
   .pr-card { margin-top: 10px; }
 }
+
+/* プラグイン・製品の料金 */
+.pr-prodcard { padding: 28px 26px; border: 1.5px solid #dbe6f0; border-radius: 16px; background: var(--white); display: grid; gap: 14px; }
+.pr-prodhead { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.pr-prodhead h3 { margin: 0; font-size: 1.3rem; color: var(--navy); }
+.pr-soon { padding: 3px 12px; border-radius: 999px; background: #fff3d6; color: #8a5a00; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em; }
+.pr-prodplans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.pr-pp { display: grid; gap: 2px; align-content: start; padding: 16px 16px 14px; border: 1.5px solid #e4ecf4; border-radius: 12px; background: #fafcfe; font-size: 0.88rem; color: #4a5b6c; }
+.pr-pp.main { border-color: var(--blue); background: #f2f8fe; }
+.pr-pp b { color: var(--navy); font-size: 1rem; }
+.pr-pp small { color: #6b7c8c; }
+.pr-prodopt { margin: 0; padding: 12px 14px; border-radius: 10px; background: #f3f7fb; font-size: 0.88rem; color: #4a5b6c; }
+.pr-prodopt b { margin-right: 10px; color: var(--navy); }
+@media (max-width: 960px) { .pr-prodplans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .pr-prodplans { grid-template-columns: minmax(0, 1fr); } .pr-prodcard { padding: 22px 18px; } }
