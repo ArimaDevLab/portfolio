@@ -16,6 +16,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/contact`, changeFrequency: "yearly", priority: 0.6 },
     { url: `${BASE}/lab`, changeFrequency: "weekly", priority: 0.5 },
     { url: `${BASE}/news`, changeFrequency: "weekly", priority: 0.5 },
+    { url: `${BASE}/legal/tokusho`, changeFrequency: "yearly", priority: 0.3 },
+    { url: `${BASE}/legal/privacy`, changeFrequency: "yearly", priority: 0.3 },
+    { url: `${BASE}/legal/terms-passbook-ocr`, changeFrequency: "yearly", priority: 0.3 },
   ];
   const works: MetadataRoute.Sitemap = getWorks().map((w) => ({
     url: `${BASE}/works/${w.slug}`,
