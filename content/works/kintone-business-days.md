@@ -9,6 +9,8 @@ order: 4
 before: "カレンダーで土日祝や年末年始を数えて、期限を手で入れる"
 after: "起算日を入れて保存するだけで、N営業日後が自動で入る"
 win: "入力は起算日だけ"
+press: "窓の杜"
+press_url: "https://forest.watch.impress.co.jp/docs/digest/2162970.html"
 draft: false
 ---
 
