@@ -91,9 +91,12 @@ export default function PricingPage() {
                   </div>
                 ))}
               </div>
-              <p className="pr-prodopt"><b>オプション</b>{pd.options}</p>
+              {"options" in pd && pd.options && <p className="pr-prodopt"><b>オプション</b>{pd.options}</p>}
               <p className="pr-small">{pd.note}</p>
-              <Link className="pr-link" href={pd.href}>{pd.name}の紹介ページへ →</Link>
+              <div className="pr-prodlinks">
+                {"cta" in pd && pd.cta && <Link className="button primary small" href={pd.cta.href}>{pd.cta.label}</Link>}
+                <Link className="pr-link" href={pd.href}>{pd.name}の紹介ページへ →</Link>
+              </div>
             </article>
           ))}
         </div>
