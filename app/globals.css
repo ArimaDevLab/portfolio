@@ -2098,3 +2098,7 @@ img { max-width: 100%; }
   .tw h1 > span, .tw-mark { -webkit-text-stroke: 10px #eef8fd; paint-order: stroke fill; }
   .tw h1 > span, .tw-lead { text-shadow: 0 0 2px #e8f5fd, 0 0 10px #e8f5fd, 0 0 18px #e8f5fd, 0 0 28px #e8f5fd; }
 }
+
+/* フッターの規約リンク */
+.footer-legal { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.82rem; }
+.footer-legal a { color: inherit; opacity: 0.8; text-decoration: underline; text-underline-offset: 3px; }

@@ -88,6 +88,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 </Link>
               ))}
             </nav>
+            <nav aria-label="規約など" className="footer-legal">
+              <Link href="/legal/tokusho">特定商取引法に基づく表記</Link>
+              <Link href="/legal/privacy">プライバシーポリシー</Link>
+            </nav>
             <p className="copy">© {new Date().getFullYear()} {site.name}</p>
           </div>
         </footer>
