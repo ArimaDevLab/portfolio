@@ -77,8 +77,10 @@ a.hm-card:hover { border-color: #9fc3e4; box-shadow: 0 10px 26px rgba(11, 63, 10
 /* 3つの約束・料金 */
 .hm-trust { margin-top: 34px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .hm-trust .hm-card { padding: 32px; }
-.hm-k { display: block; font-size: 32px; font-weight: 900; color: var(--blue); }
-.hm-trust b { display: block; margin-top: 10px; font-size: 19px; color: var(--navy); }
+.hm-ico { display: block; color: var(--navy); }
+.hm-ico .acc { stroke: #f5a623; }
+.hm-ico .acc.fill { fill: #f5a623; }
+.hm-trust b { display: block; margin-top: 18px; font-size: 19px; color: var(--navy); }
 .hm-trust p, .hm-cards3 .hm-card > p { margin: 10px 0 0; font-size: 15px; line-height: 1.85; color: var(--muted); }
 .hm-pname { display: block; margin-top: 12px; font-size: 18px; color: var(--navy); }
 .hm-price { margin-top: 8px; font-size: 30px; font-weight: 900; color: var(--navy); }

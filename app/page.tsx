@@ -10,6 +10,38 @@ import "./home.css";
 const shortName = (title: string) =>
   title.match(/（(?!無料）)([^）]+)）\s*$/)?.[1] ?? title.replace(/（無料）\s*$/, "");
 
+
+// 3つの約束のイラスト（オリジナルの線画）。stroke は currentColor、強調だけ .acc
+const TRUST_ICONS: Record<string, React.ReactNode> = {
+  // 読み取り専用：目
+  "01": (
+    <>
+      <path d="M6 32C14 19 24 13 32 13s18 6 26 19c-8 13-18 19-26 19S14 45 6 32Z" />
+      <circle cx="32" cy="32" r="10" />
+      <circle className="acc fill" cx="32" cy="32" r="4" />
+    </>
+  ),
+  // 外には出さない：パソコンの中に鍵
+  "02": (
+    <>
+      <rect x="8" y="9" width="48" height="35" rx="4" />
+      <path d="M24 55h16M32 44v11" />
+      <rect x="24" y="24" width="16" height="12" rx="2" />
+      <path d="M27 24v-3a5 5 0 0 1 10 0v3" />
+      <circle className="acc fill" cx="32" cy="30" r="1.6" />
+    </>
+  ),
+  // ひとりで最後まで：スタートからゴールの旗まで
+  "03": (
+    <>
+      <circle cx="10" cy="54" r="4.5" />
+      <path d="M15 53C34 53 14 41 32 41c14 0 4-11 16-11" strokeDasharray="3 4.5" />
+      <path d="M48 31V5" />
+      <path className="acc" d="M48 5h14l-5 8 5 8H48" />
+    </>
+  ),
+};
+
 export default function Home() {
   const h = site.home;
   const news = getNews().slice(0, 3);
@@ -127,7 +159,9 @@ export default function Home() {
           <div className="hm-trust">
             {h.trust.map((t) => (
               <div key={t.k} className="hm-card" data-reveal>
-                <span className="hm-k">{t.k}</span>
+                <svg className="hm-ico" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  {TRUST_ICONS[t.k]}
+                </svg>
                 <b>{t.t}</b>
                 <p>{t.d}</p>
               </div>
