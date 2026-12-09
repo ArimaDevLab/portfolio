@@ -38,7 +38,8 @@ export default function Home() {
     .sort((a, b) => Number(!!b.press?.headline) - Number(!!a.press?.headline))
     .map((w) => ({
       slug: w.slug,
-      name: w.title.match(/（([^）]+)）\s*$/)?.[1] ?? w.title,
+      // 「〜（英語名）」の括弧の中を短い名前に。「（無料）」のような添え書きは名前にしない
+      name: w.title.match(/（(?!無料）)([^）]+)）\s*$/)?.[1] ?? w.title.replace(/（無料）\s*$/, ""),
       sub: w.tags[0] ?? "",
       img: w.cover,
       press: w.press!.name,

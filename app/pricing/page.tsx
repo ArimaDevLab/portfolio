@@ -79,6 +79,7 @@ export default function PricingPage() {
               <div className="pr-prodhead">
                 <h3>{pd.name}</h3>
                 {pd.soon && <span className="pr-soon">Coming soon</span>}
+                {"badge" in pd && pd.badge && <span className="pr-soon pr-badge">{pd.badge}</span>}
               </div>
               <p className="pr-body">{pd.lead}</p>
               <div className="pr-prodplans">
