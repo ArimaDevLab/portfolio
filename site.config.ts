@@ -29,6 +29,12 @@ export const site = {
   // say: 最初の画面のロボットのセリフ、screen: ノートパソコンに映す画像（省略するとカード画像）
   // トップページ：製品カード（写真つき）と、3つの約束
   home: {
+    // ファーストビューの大きな画面（タブで切り替え）
+    showcase: [
+      { key: "check", label: "ガバナンス診断", title: "kintone 環境 健康診断レポート（デモ用の架空のデータ）", href: "/works/kintone-check", video: "/home/demo-check.mp4", img: "/home/demo-check-poster.webp", alt: "健康診断レポートの画面。サマリー、アプリ一覧、依存関係図を順に見せる動画" },
+      { key: "address", label: "住所クリーナー", title: "住所の一括正規化（kintone）", href: "/works/address-cleaner", img: "/home/demo-address.webp", alt: "住所の一括正規化の確認画面。変更前と変更後を並べて表示" },
+      { key: "redact", label: "黒塗り添付", title: "添付する前に個人情報を黒塗り", href: "/works/kintone-redact", img: "/home/demo-redact.webp", alt: "問い合わせ画面の個人情報を自動で黒塗りした例" },
+    ],
     products: [
       { slug: "kintone-check", name: "ガバナンス診断", line: "全アプリを読み取り専用で巡回し、健康診断レポートに。", tag: "モニター募集中", img: "check", alt: "紺色のラメの写真" },
       { slug: "address-cleaner", name: "住所クリーナー", line: "住所の表記ゆれを、一覧からまとめて整える。", tag: "モニター募集中", img: "address", alt: "青とピンクの層の写真" },

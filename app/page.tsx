@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ContactBand from "@/components/ContactBand";
+import HeroShowcase from "@/components/HeroShowcase";
 import RevealObserver from "@/components/RevealObserver";
 import { fmtDate, getNews, KIND_LABEL } from "@/lib/news";
 import { getWork, getWorks } from "@/lib/works";
@@ -71,47 +72,26 @@ export default function Home() {
     <main className="hm">
       <RevealObserver />
 
-      {/* ファーストビュー */}
+      {/* ファーストビュー：中央に見出し、すぐ下に大きな画面 */}
       <section className="hm-hero">
-        <div className="hm-wrap hm-hero-in">
-          <div className="hm-hero-text">
-            <Link href={site.hero.notice.href} className="hm-notice">
-              <b>{site.hero.notice.label}</b>
-              {site.hero.notice.text} →
-            </Link>
-            <h1>
-              {site.hero.headline[0]}
-              <br />
-              {site.hero.headline[1]}
-            </h1>
-            <p className="hm-lead">
-              診断。整理。黒塗り。転記。
-              <br />
-              手でやっている作業を、ひとりで企画から公開まで。
-            </p>
-            <div className="hm-cta">
-              <Link className="hm-btn" href="/contact">無料で相談する</Link>
-              <Link className="hm-btn2" href="/pricing">料金の目安を見る</Link>
-            </div>
+        <div className="hm-wrap hm-hero-text">
+          <Link href={site.hero.notice.href} className="hm-notice">
+            <b>{site.hero.notice.label}</b>
+            {site.hero.notice.text} →
+          </Link>
+          <h1>
+            {site.hero.headline[0]}
+            <br className="hm-br" />
+            {site.hero.headline[1]}
+          </h1>
+          <p className="hm-lead">診断。整理。黒塗り。転記。手でやっている作業を、ひとりで企画から公開まで。</p>
+          <div className="hm-cta">
+            <Link className="hm-btn" href="/contact">無料で相談する</Link>
+            <Link className="hm-btn2" href="/pricing">料金の目安を見る</Link>
           </div>
-
-          <div className="hm-shots" aria-label="実際の画面（一部）">
-            <figure className="hm-shot s1">
-              <figcaption><b>ガバナンス診断</b><span>レポートの一部</span></figcaption>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/home/hero-check.webp" alt="診断レポートの集計（対象アプリ、要対応の件数）" width={676} height={116} />
-            </figure>
-            <figure className="hm-shot s2">
-              <figcaption><b>住所クリーナー</b><span>変更前の確認画面</span></figcaption>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/home/hero-address.webp" alt="住所の一括正規化：変更内容の確認画面" width={777} height={398} />
-            </figure>
-            <figure className="hm-shot s3">
-              <figcaption><b>黒塗り添付</b><span>黒塗りした画像（例）</span></figcaption>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/home/hero-redact.webp" alt="問い合わせ画面の個人情報を自動で黒塗りした例" width={520} height={262} />
-            </figure>
-          </div>
+        </div>
+        <div className="hm-stage">
+          <HeroShowcase tabs={h.showcase} />
         </div>
       </section>
 
