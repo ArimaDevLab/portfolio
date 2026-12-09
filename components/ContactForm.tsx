@@ -4,14 +4,16 @@ import { useState } from "react";
 
 export const MONITOR = "kintone健康診断のモニター申し込み（無料）";
 export const LOCAL = "ローカルツールの導入相談";
-const TOPICS = [MONITOR, "kintoneのカスタマイズ・プラグイン開発", "kintoneアプリの診断・見直し", "外部サービスとの連携", LOCAL, "その他"];
+export const ADDRESS_MONITOR = "住所クリーナーのモニター申し込み（初回データ整備パック無料）";
+const TOPICS = [MONITOR, ADDRESS_MONITOR, "kintoneのカスタマイズ・プラグイン開発", "kintoneアプリの診断・見直し", "外部サービスとの連携", LOCAL, "その他"];
 
 type Status = "idle" | "sending" | "sent" | "error";
 
 export default function ContactForm({ endpoint, email, initialTopic }: { endpoint: string; email: string; initialTopic?: string }) {
   const [status, setStatus] = useState<Status>("idle");
-  const [topic, setTopic] = useState(initialTopic && TOPICS.includes(initialTopic) ? initialTopic : TOPICS[1]);
+  const [topic, setTopic] = useState(initialTopic && TOPICS.includes(initialTopic) ? initialTopic : TOPICS[2]);
   const monitor = topic === MONITOR;
+  const addressMonitor = topic === ADDRESS_MONITOR;
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -28,6 +30,7 @@ export default function ContactForm({ endpoint, email, initialTopic }: { endpoin
         `メールアドレス：${data.get("email")}`,
         `ご相談の種類：${data.get("topic")}`,
         ...(data.get("apps") ? [`アプリのだいたいの数：${data.get("apps")}`] : []),
+        ...(data.get("records") ? [`整えたい住所のだいたいの件数：${data.get("records")}`] : []),
         "",
         String(data.get("message")),
       ].join("\n");
@@ -104,6 +107,21 @@ export default function ContactForm({ endpoint, email, initialTopic }: { endpoin
           </select>
         </div>
       )}
+      {addressMonitor && (
+        <div className="field">
+          <label htmlFor="records">
+            整えたい住所のだいたいの件数<span className="req">必須</span>
+          </label>
+          <select id="records" name="records" required defaultValue="">
+            <option value="" disabled>選んでください</option>
+            <option>1,000件まで</option>
+            <option>1,001〜10,000件</option>
+            <option>10,001〜30,000件</option>
+            <option>30,000件を超える</option>
+            <option>わからない</option>
+          </select>
+        </div>
+      )}
       <div className="field">
         <label htmlFor="message">
           ご相談の内容<span className="req">必須</span>
@@ -114,7 +132,9 @@ export default function ContactForm({ endpoint, email, initialTopic }: { endpoin
           rows={8}
           required
           placeholder={
-            monitor
+            addressMonitor
+              ? "例：顧客管理アプリの住所が、全角・半角や「丁目」の書き方がばらばらで、建物名も同じ欄に入っている。など、今の住所の入り方を書いてください（実際の住所は書かないでください）"
+              : monitor
               ? "例：アプリが増えすぎて、どれが使われているか分からない。退職した人が管理者のままのアプリがありそう。など、気になっていることを書いてください"
               : "例：取引先ごとに違う締め日から支払日を自動で出したい。kintoneの申請アプリから、承認されたらSlackに通知したい。など"
           }

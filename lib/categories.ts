@@ -11,7 +11,7 @@ type CategoryConfig = {
 };
 
 // カードの右上に出す状態のタグ
-const STATUS = ["販売準備中", "試作", "無料サンプル", "製作中"];
+const STATUS = ["モニター募集中", "販売準備中", "試作", "無料サンプル", "製作中"];
 
 /** site.config のタブ定義を、作品の中身と合わせてカードの形にする */
 export function buildCategories(list: readonly CategoryConfig[]): ProductCategory[] {

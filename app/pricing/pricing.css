@@ -72,6 +72,7 @@
 .pr-prodhead { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
 .pr-prodhead h3 { margin: 0; font-size: 1.3rem; color: var(--navy); }
 .pr-soon { padding: 3px 12px; border-radius: 999px; background: #fff3d6; color: #8a5a00; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em; }
+.pr-badge { background: #ffe6d9; color: #b23f0c; }
 .pr-prodplans { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
 .pr-prodlinks { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; }
 .pr-prodcard + .pr-prodcard { margin-top: 20px; }
