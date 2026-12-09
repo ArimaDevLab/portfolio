@@ -33,7 +33,7 @@ export default function LabPage() {
       <section className="section works lab-body">
         <div className="section-inner">
           <ProductShowcase categories={categories} total={total} press={press} />
-          <Link href="/#works" className="text-link lab-back">kintone・ローカルツールのプロダクトを見る</Link>
+          <Link href="/#products" className="text-link lab-back">kintone・ローカルツールのプロダクトを見る</Link>
         </div>
       </section>
     </main>

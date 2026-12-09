@@ -12,7 +12,7 @@ export const site = {
     // 見出しの下に並べる「できること」の札
     chips: ["プラグイン開発", "カスタマイズJS", "アプリ診断", "外部連携", "業務の整理", "導入・改善"],
     // 見出しの上に出す小さなお知らせ（不要になったら notice ごと消す）
-    notice: { label: "掲載", text: "Trend Watcher が窓の杜で紹介されました", href: "/news/2026-11-16-madonomori" },
+    notice: { label: "掲載", text: "営業日計算サンプルJSが窓の杜で紹介されました", href: "/news/2026-12-08-madonomori-business-days" },
     lead: "kintoneのカスタマイズJS・プラグイン開発と、Zapier・Makeなどとの連携を、企画・仕様設計から導入まで一人で担当します。実装にはAI（Claude Code）を活用し、短期間で形にします。",
     // 最初の画面で、ノートパソコンの横に並べる4つ（products はプロダクトの数を自動で入れる）
     badges: [
@@ -27,6 +27,27 @@ export const site = {
   // トップのスライダーに出す kintone のプロダクト（並べた順に表示）。slug は content/works のファイル名
   // kind: 種類、name: サムネイルの短い名前、catch: 製品の一文（\n の位置で改行）
   // say: 最初の画面のロボットのセリフ、screen: ノートパソコンに映す画像（省略するとカード画像）
+  // トップページ：「こんな手作業はありませんか？」の入口と、3つの約束
+  home: {
+    pains: [
+      { pain: "kintoneのアプリが増えて、何がどう使われているか分からない", slug: "kintone-check", name: "ガバナンス診断", what: "全アプリを読み取り専用で巡回し、健康診断レポート1本にまとめます", tag: "モニター募集中" },
+      { pain: "住所の表記ゆれ・建物名・郵便番号を、1件ずつ手で直している", slug: "address-cleaner", name: "住所クリーナー", what: "一覧からまとめて整え、変更を確かめてから反映します", tag: "モニター募集中" },
+      { pain: "添付する画像の個人情報を、別のソフトで黒塗りしている", slug: "kintone-redact", name: "黒塗り添付", what: "添付する前に自動で見つけて黒塗りし、そのまま保存します", tag: "試作" },
+      { pain: "添付のPDFを1件ずつダウンロードして、見比べている", slug: "pdf-compare-viewer", name: "PDF並べて比較ビューア", what: "ダウンロードせずに1画面で並べて比べ、そのまま書き込めます", tag: "プラグイン" },
+      { pain: "通帳の取引を、手で打ち込んで転記している", slug: "passbook-ocr", name: "通帳OCR転記ツール", what: "画像も結果も外部へ送らず、パソコンの中だけでCSVにします", tag: "買い切り" },
+    ],
+    // ビフォー／アフターのカードに出す製品（文面は content/works の before / after）
+    cards: ["kintone-check", "address-cleaner", "kintone-redact"],
+    cardNames: { "kintone-check": "ガバナンス診断", "address-cleaner": "住所クリーナー", "kintone-redact": "黒塗り添付" } as Record<string, string>,
+    cardTags: { "kintone-check": "モニター募集中", "address-cleaner": "モニター募集中", "kintone-redact": "試作" } as Record<string, string>,
+    more: ["pdf-compare-viewer", "passbook-ocr"],
+    trust: [
+      { k: "01", t: "読み取り専用。", d: "診断は、読み取りだけで動きます。いまのアプリやデータは変わりません。" },
+      { k: "02", t: "外には出さない。", d: "通帳OCRなどは、画像も読み取り結果も外部へ送らず、パソコンの中だけで処理します。" },
+      { k: "03", t: "ひとりで最後まで。", d: "企画・仕様設計から導入まで、同じ人が担当します。話が行き違いません。" },
+    ],
+  },
+
   heroSlides: [
     { slug: "kintone-check", kind: "診断ツール", name: "ガバナンス診断", catch: "放置アプリも、権限の穴も、\n健康診断レポートに。", say: "いまアプリを診断してます", screen: "/works/kintone-check-summary.png" },
     { slug: "address-cleaner", kind: "プラグイン", name: "住所クリーナー", catch: "住所の表記ゆれ・建物名・\n郵便番号を、一括できれいに。", say: "いま住所を整えてます", screen: "/works/address-cleaner-screen.png" },

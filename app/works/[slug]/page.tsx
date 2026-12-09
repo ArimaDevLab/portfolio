@@ -33,7 +33,7 @@ export default async function WorkPage({ params }: Props) {
   const inLab = site.labCategories.some((c) => c.items.some((i) => i.slug === work.slug));
   return (
     <main className="work">
-      <Link href={inLab ? "/lab" : "/#works"} className="back">
+      <Link href={inLab ? "/lab" : "/#products"} className="back">
         {inLab ? "作品集へ戻る" : "プロダクト一覧へ戻る"}
       </Link>
       <h1>{work.title}</h1>

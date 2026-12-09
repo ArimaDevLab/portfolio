@@ -29,9 +29,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#ffffff" };
 
 const nav = [
-  { href: "/#service", label: "できること" },
-  { href: "/#process", label: "進め方" },
-  { href: "/#works", label: "プロダクト" },
+  { href: "/#products", label: "プロダクト" },
   { href: "/local", label: "ローカルツール" },
   { href: "/pricing", label: "料金" },
   { href: "/about", label: "私について" },
