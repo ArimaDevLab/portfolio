@@ -30,6 +30,7 @@ export const viewport: Viewport = { themeColor: "#ffffff" };
 
 const nav = [
   { href: "/#products", label: "プロダクト" },
+  { href: "/works/gielve", label: "MEO" },
   { href: "/local", label: "ローカルツール" },
   { href: "/pricing", label: "料金" },
   { href: "/about", label: "私について" },

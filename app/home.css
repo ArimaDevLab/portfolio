@@ -109,3 +109,16 @@ a.hm-card:hover { border-color: #9fc3e4; box-shadow: 0 10px 26px rgba(11, 63, 10
   .hm-news a { grid-template-columns: 1fr; gap: 6px; }
 }
 @media (max-width: 420px) { .hm-wrap { padding: 0 16px; } .hm-cta a { width: 100%; text-align: center; } }
+
+/* 製品カード（写真つき） */
+.hm-prods { margin-top: 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.hm-prod { display: flex; flex-direction: column; overflow: hidden; border: 1px solid #dbe6f0; border-radius: 16px; background: #fff; color: var(--ink); transition: box-shadow .25s, border-color .25s; }
+.hm-prod:hover { border-color: #9fc3e4; box-shadow: 0 12px 28px rgba(11, 63, 104, .12); }
+.hm-prod img { display: block; width: 100%; height: auto; aspect-ratio: 880 / 400; object-fit: cover; }
+.hm-prod-body { display: flex; flex-direction: column; gap: 10px; padding: 22px 24px 24px; flex: 1; }
+.hm-prod-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.hm-prod-top b { font-size: 19px; color: var(--navy); }
+.hm-prod-line { font-size: 14px; line-height: 1.8; color: var(--muted); }
+.hm-prod .hm-go { margin-top: auto; padding-top: 6px; }
+.hm-cards3.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 960px) { .hm-prods { grid-template-columns: 1fr; } .hm-cards3.four { grid-template-columns: 1fr; } }

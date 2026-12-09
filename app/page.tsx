@@ -19,8 +19,6 @@ export default function Home() {
     .sort((a, b) => Number(!!b.press?.headline) - Number(!!a.press?.headline));
   const SHOW = 8;
 
-  const cards = h.cards.map((slug) => ({ slug, w: getWork(slug) })).filter((c) => c.w?.before && c.w?.after);
-  const more = h.more.map((slug) => getWork(slug)).filter((w) => !!w);
 
   // 料金の目安は、料金ページと同じ設定から取る
   const plan = site.pricing.plans[0];
@@ -29,7 +27,8 @@ export default function Home() {
   const prices = [
     { tag: "診断", name: plan.name, price: plan.price, unit: "", was: plan.was, note: plan.priceNote },
     addr && { tag: "プラグイン", name: "住所クリーナー", price: "3,000円〜", unit: "/ 月", note: addr.badge ?? "", href: addr.href },
-    ocr && { tag: "買い切り", name: "通帳OCR転記ツール", price: "14,800円", unit: "（1ライセンス）", note: "体験版もあります", href: ocr.href },
+    { tag: "運用サービス", name: "ジエルブ（MEO）", price: "3,980円", unit: "/ 月", note: "モニター価格・先着10院・初期費用0円", href: "/works/gielve" },
+    ocr && { tag: "買い切り", name: "通帳OCR転記ツール", price: "14,800円", unit: "", note: "買い切り・1ライセンス。体験版もあります", href: ocr.href },
   ].filter(Boolean) as { tag: string; name: string; price: string; unit: string; was?: string; note: string; href?: string }[];
 
   return (
@@ -52,7 +51,7 @@ export default function Home() {
             <p className="hm-lead">
               診断。整理。黒塗り。転記。
               <br />
-              いまの「手でやっている作業」を、プロダクトと受託開発で片づけます。企画から公開まで、ひとりで担当します。
+              手でやっている作業を、ひとりで企画から公開まで。
             </p>
             <div className="hm-cta">
               <Link className="hm-btn" href="/contact">無料で相談する</Link>
@@ -98,44 +97,20 @@ export default function Home() {
         </section>
       )}
 
-      {/* 悩みから選ぶ */}
-      <section id="products" className="hm-sec">
+      {/* 製品（写真つきのカード） */}
+      <section id="products" className="hm-sec soft">
         <div className="hm-wrap">
-          <h2 className="hm-h2">こんな「手作業」はありませんか？</h2>
-          <p className="hm-sub">当てはまるものから、解決するプロダクトに進めます。</p>
-          <div className="hm-rows" data-reveal>
-            {h.pains.map((r) => (
-              <Link key={r.slug} href={`/works/${r.slug}`} className="hm-row">
-                <span className="hm-pain">{r.pain}</span>
-                <span className="hm-arrow" aria-hidden="true">→</span>
-                <span className="hm-sol"><b>{r.name}</b><span>{r.what}</span></span>
-                <span className="hm-pill">{r.tag}</span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ビフォー／アフター */}
-      <section className="hm-sec soft">
-        <div className="hm-wrap">
-          <h2 className="hm-h2">プロダクト</h2>
-          <p className="hm-sub">使う前と使ったあとで、作業がどう変わるか。</p>
-          <div className="hm-cards3">
-            {cards.map(({ slug, w }) => (
-              <Link key={slug} href={`/works/${slug}`} className="hm-card" data-reveal>
-                <span className="hm-card-top"><b>{h.cardNames[slug] ?? w!.title}</b><span className="hm-pill">{h.cardTags[slug]}</span></span>
-                <span className="hm-ba before"><i>BEFORE</i><span>{w!.before}</span></span>
-                <span className="hm-ba after"><i>AFTER</i><span>{w!.after}</span></span>
-                <span className="hm-go">詳しく見る →</span>
-              </Link>
-            ))}
-          </div>
-          <div className="hm-cards2">
-            {more.map((w) => (
-              <Link key={w!.slug} href={`/works/${w!.slug}`} className="hm-card small" data-reveal>
-                <span className="hm-card-top"><b>{shortName(w!.title) === w!.title ? w!.title : w!.title.replace(/（[^）]+）\s*$/, "")}</b></span>
-                <span className="hm-small-d">{w!.summary}</span>
+          <h2 className="hm-h2">プロダクトと運用サービス</h2>
+          <div className="hm-prods">
+            {h.products.map((p) => (
+              <Link key={p.slug} href={`/works/${p.slug}`} className="hm-prod" data-reveal>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`/home/card-${p.img}.webp`} alt={p.alt} width={880} height={400} loading="lazy" decoding="async" />
+                <span className="hm-prod-body">
+                  <span className="hm-prod-top"><b>{p.name}</b><span className="hm-pill">{p.tag}</span></span>
+                  <span className="hm-prod-line">{p.line}</span>
+                  <span className="hm-go">詳しく見る →</span>
+                </span>
               </Link>
             ))}
           </div>
@@ -168,7 +143,7 @@ export default function Home() {
             <h2 className="hm-h2">料金の目安</h2>
             <Link href="/pricing" className="hm-ulink">料金ページを見る →</Link>
           </div>
-          <div className="hm-cards3">
+          <div className="hm-cards3 four">
             {prices.map((p) => (
               <div key={p.name} className="hm-card" data-reveal>
                 <span className="hm-pill">{p.tag}</span>
@@ -182,7 +157,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <p className="hm-tax">価格は税別です。</p>
+          <p className="hm-tax">価格は税別です（ジエルブは紹介ページの表記に従います）。</p>
         </div>
       </section>
 
