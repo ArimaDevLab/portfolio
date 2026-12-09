@@ -13,12 +13,13 @@ const shortName = (title: string) =>
 
 // 3つの約束のイラスト（オリジナルの線画）。stroke は currentColor、強調だけ .acc
 const TRUST_ICONS: Record<string, React.ReactNode> = {
-  // 読み取り専用：目
+  // 読み取り専用：書類を虫めがねで見る
   "01": (
     <>
-      <path d="M6 32C14 19 24 13 32 13s18 6 26 19c-8 13-18 19-26 19S14 45 6 32Z" />
-      <circle cx="32" cy="32" r="10" />
-      <circle className="acc fill" cx="32" cy="32" r="4" />
+      <rect x="10" y="6" width="32" height="44" rx="4" />
+      <path d="M17 17h18M17 25h18M17 33h8" />
+      <circle className="acc" cx="42" cy="38" r="10" />
+      <path className="acc" d="m49.5 45.5 9 9" />
     </>
   ),
   // 外には出さない：パソコンの中に鍵
@@ -62,6 +63,9 @@ export default function Home() {
     { tag: "運用サービス", name: "ジエルブ（MEO）", price: "3,980円", unit: "/ 月", note: "モニター価格・先着10院・初期費用0円", href: "/works/gielve" },
     ocr && { tag: "買い切り", name: "通帳OCR転記ツール", price: "14,800円", unit: "", note: "買い切り・1ライセンス。体験版もあります", href: ocr.href },
   ].filter(Boolean) as { tag: string; name: string; price: string; unit: string; was?: string; note: string; href?: string }[];
+
+  // 料金カードの差し色（ロゴの4色）
+  const TONE: Record<string, string> = { 診断: "#1f6fb8", プラグイン: "#6fa8dc", 運用サービス: "#f5a623", 買い切り: "#0b3f68" };
 
   return (
     <main className="hm">
@@ -179,12 +183,12 @@ export default function Home() {
           </div>
           <div className="hm-cards3 four">
             {prices.map((p) => (
-              <div key={p.name} className="hm-card" data-reveal>
-                <span className="hm-pill">{p.tag}</span>
+              <div key={p.name} className="hm-card hm-pc" data-reveal style={{ "--tone": TONE[p.tag] } as React.CSSProperties}>
+                <span className="hm-pill hm-tone">{p.tag}</span>
                 <b className="hm-pname">{p.name}</b>
                 <div className="hm-price">
                   {p.was && <s>{p.was}</s>}
-                  {p.price}
+                  {p.price === "無料" ? <em className="hm-free">無料</em> : p.price}
                   {p.unit && <small> {p.unit}</small>}
                 </div>
                 {p.note && <p>{p.note}</p>}

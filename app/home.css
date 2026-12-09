@@ -124,3 +124,8 @@ a.hm-card:hover { border-color: #9fc3e4; box-shadow: 0 10px 26px rgba(11, 63, 10
 .hm-prod .hm-go { margin-top: auto; padding-top: 6px; }
 .hm-cards3.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 960px) { .hm-prods { grid-template-columns: 1fr; } .hm-cards3.four { grid-template-columns: 1fr; } }
+
+/* 料金カードの差し色 */
+.hm-pc { border-top: 5px solid var(--tone); }
+.hm-pill.hm-tone { background: color-mix(in srgb, var(--tone) 16%, #fff); color: #0b3f68; }
+.hm-free { font-style: normal; display: inline-block; padding: 1px 12px; border-radius: 8px; font-size: 22px; background: #f5a623; color: #0b3f68; }
