@@ -37,7 +37,7 @@ ahill（アヒル）（以下「当方」）は、このサイトとソフトウ
 
 ## 6. お問い合わせ
 
-ahill（アヒル）　arima.dev.lab@outlook.jp
+ahill（アヒル）　ahill.works@outlook.jp
 
 ## 7. 改定
 

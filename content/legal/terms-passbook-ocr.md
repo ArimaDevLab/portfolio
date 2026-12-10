@@ -84,4 +84,4 @@ description: "通帳OCR転記ツール（完全ローカル版）の利用規約
 
 制定日：2026年10月12日　／　最終改定：2026年12月8日  
 提供者：ahill（アヒル）  
-連絡先：arima.dev.lab@outlook.jp
+連絡先：ahill.works@outlook.jp

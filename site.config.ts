@@ -22,7 +22,7 @@ export const site = {
       { top: "", big: "", bottom: "内容を\n外に出さない\n設計" },
     ],
   },
-  email: "arima.dev.lab@outlook.jp",
+  email: "ahill.works@outlook.jp",
 
   // トップのスライダーに出す kintone のプロダクト（並べた順に表示）。slug は content/works のファイル名
   // kind: 種類、name: サムネイルの短い名前、catch: 製品の一文（\n の位置で改行）

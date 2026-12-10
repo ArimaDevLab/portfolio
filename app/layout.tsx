@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { site } from "@/site.config";
-import { Robot } from "@/components/about/Doodles";
 import MobileMenu from "@/components/MobileMenu";
 import "./globals.css";
 
@@ -65,7 +64,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               ))}
             </nav>
             <span className="hd-cta">
-              <span className="hd-bot" aria-hidden="true"><Robot /></span>
               <Link href="/contact" className="button primary small">
                 相談する
               </Link>

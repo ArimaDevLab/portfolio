@@ -64,7 +64,7 @@ npm run new-work -- my-new-app "作品タイトル"
 
 送信には Formspree（無料プランあり）を使います。
 
-1. https://formspree.io でアカウントを作り、フォームを作成する（通知先に arima.dev.lab@outlook.jp を設定）
+1. https://formspree.io でアカウントを作り、フォームを作成する（通知先に ahill.works@outlook.jp を設定）
 2. 表示されたフォームの URL（`https://formspree.io/f/xxxxxxx`）を `site.config.ts` の `contactFormEndpoint` に入れて push する
 
 `contactFormEndpoint` が空のあいだは、送信ボタンを押すと入力内容入りでメールアプリが開きます。
