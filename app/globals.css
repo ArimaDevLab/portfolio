@@ -1,12 +1,12 @@
 :root {
   --white: #ffffff;
-  --mist: #f3f6f9;      /* 交互に敷くセクションの背景 */
+  --mist: #fff6e0;      /* 交互に敷くセクションの背景 */
   --ink: #17283a;       /* 本文・見出し */
   --muted: #586776;     /* 補助文字 */
   --navy: #0b3f68;      /* ロゴの紺。ボタン・見出しの要素 */
   --blue: #1f6fb8;      /* ロゴの青。リンク・アイコン */
-  --sky: #e6f0f9;       /* 青の淡い面 */
-  --line: #dde4ec;
+  --sky: #ffecbd;       /* 青の淡い面 */
+  --line: #eadfc6;
   --radius: 14px;
   --gutter: clamp(20px, 5vw, 56px);
   --max: 1160px;
@@ -80,8 +80,8 @@ img { max-width: 100%; }
 /* ---------- ヒーロー ---------- */
 .hero {
   background:
-    radial-gradient(60% 70% at 85% 30%, #dcebf8 0%, rgba(220, 235, 248, 0) 70%),
-    linear-gradient(180deg, #f7fafc 0%, var(--white) 100%);
+    radial-gradient(60% 70% at 85% 30%, #ffeab5 0%, rgba(255, 234, 181, 0) 70%),
+    linear-gradient(180deg, #fffaf0 0%, var(--white) 100%);
   border-bottom: 1px solid var(--line);
 }
 .hero-inner {
@@ -380,7 +380,7 @@ img { max-width: 100%; }
 .contact .contact-mail { margin: 18px 0 0; font-family: var(--mono); font-size: 14px; color: #c9d8e6; }
 
 /* ---------- フッター ---------- */
-.site-footer { background: var(--white); border-top: 1px solid var(--line); }
+.site-footer { background: #fcd04f; border-top: 0; color: #172a3d; }
 .footer-inner {
   max-width: var(--max);
   margin: 0 auto;
@@ -391,10 +391,11 @@ img { max-width: 100%; }
   gap: 24px;
 }
 .footer-brand p { margin: 10px 0 0; font-size: 14px; }
-.footer-brand a:not(.brand) { color: var(--blue); text-underline-offset: 4px; }
+.footer-brand a:not(.brand) { color: var(--navy); text-underline-offset: 4px; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 14px; font-weight: 700; }
 .site-footer nav a { text-decoration: none; }
-.site-footer nav a:hover { color: var(--blue); }
+.site-footer nav a { color: #172a3d; }
+.site-footer nav a:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 4px; }
 .copy { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter) 32px; color: var(--muted); font-size: 12px; }
 
 /* ---------- 作品詳細 ---------- */
@@ -480,8 +481,8 @@ img { max-width: 100%; }
 .text-link::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 10px; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); }
 .page-head {
   background:
-    radial-gradient(60% 90% at 85% 10%, #dcebf8 0%, rgba(220, 235, 248, 0) 70%),
-    linear-gradient(180deg, #f7fafc 0%, var(--white) 100%);
+    radial-gradient(60% 90% at 85% 10%, #ffeab5 0%, rgba(255, 234, 181, 0) 70%),
+    linear-gradient(180deg, #fffaf0 0%, var(--white) 100%);
   border-bottom: 1px solid var(--line);
   padding: clamp(56px, 8vw, 96px) 0 clamp(48px, 6vw, 72px);
 }

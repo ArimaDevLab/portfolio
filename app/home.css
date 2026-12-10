@@ -6,8 +6,8 @@
 .hm-btn { background: #f6b52a; color: #0b3f68; }
 .hm-btn:hover { background: #ffc64d; }
 .hm-btn2 { border: 2px solid var(--navy); color: var(--navy); padding: 12px 26px; }
-.hm-btn2:hover { background: #eaf3fb; }
-.hm-pill { display: inline-block; padding: 4px 12px; border-radius: 999px; background: #eaf3fb; color: var(--navy); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.hm-btn2:hover { background: #ffecbd; }
+.hm-pill { display: inline-block; padding: 4px 12px; border-radius: 999px; background: #ffecbd; color: var(--navy); font-size: 12px; font-weight: 700; white-space: nowrap; }
 .hm-ulink { color: var(--navy); font-size: 14px; font-weight: 700; border-bottom: 1px solid var(--navy); }
 .hm-ulink:hover { color: var(--blue); border-color: var(--blue); }
 
@@ -31,11 +31,11 @@
 .hs-tab.on { background: #0b3f68; color: #fff; }
 .hs-tab:focus-visible { outline: 3px solid #f6b52a; outline-offset: 2px; }
 .hs-win { margin: 26px auto 0; max-width: 980px; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 24px 60px rgba(11, 63, 104, .34); text-align: left; }
-.hs-bar { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; background: #f3f6f9; border-bottom: 1px solid #e3e9ef; }
+.hs-bar { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; background: #fff6e0; border-bottom: 1px solid #e3e9ef; }
 .hs-bar i { flex: none; width: 11px; height: 11px; border-radius: 50%; background: #d5dbe1; }
 .hs-bar span { margin: 0 auto 0 14px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: #5b6b7a; }
 .hs-bar a { flex: none; font-size: 12px; font-weight: 700; color: var(--blue); }
-.hs-view { aspect-ratio: 16 / 10; background: #f3f6f9; }
+.hs-view { aspect-ratio: 16 / 10; background: #fff6e0; }
 .hs-view video, .hs-view img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 /* 掲載の帯 */
@@ -76,7 +76,7 @@ a.hm-card:hover { border-color: #9fc3e4; box-shadow: 0 10px 26px rgba(11, 63, 10
 .hm-ba i { display: block; font-style: normal; font-size: 11px; font-weight: 900; letter-spacing: .08em; }
 .hm-ba span { display: block; margin-top: 4px; }
 .hm-ba.before { background: #f4f6f8; } .hm-ba.before i { color: var(--muted); }
-.hm-ba.after { background: #eaf3fb; border: 1px solid #bcd6ee; font-weight: 700; color: var(--navy); } .hm-ba.after i { color: var(--blue); }
+.hm-ba.after { background: #ffecbd; border: 1px solid #bcd6ee; font-weight: 700; color: var(--navy); } .hm-ba.after i { color: var(--blue); }
 .hm-go { display: block; margin-top: 16px; font-size: 14px; font-weight: 700; color: var(--blue); }
 .hm-card.small { padding: 22px 28px; }
 .hm-card.small .hm-card-top b { font-size: 18px; }
