@@ -879,7 +879,7 @@ img { max-width: 100%; }
    2026-11 デザイン更新：オレンジのアクセント・英字の小見出し・紺の帯
    ===================================================================== */
 :root {
-  --accent: #f5a524;     /* 相談ボタン・数字のアクセント */
+  --accent: #f6b52a;     /* 相談ボタン・数字のアクセント */
   --accent-ink: #172a3d; /* オレンジの上の文字 */
   --deep: #0f2a46;       /* 進め方・数字の帯の濃い紺 */
   --display: "Bricolage Grotesque", "Zen Kaku Gothic New", sans-serif;
@@ -887,7 +887,7 @@ img { max-width: 100%; }
 
 /* ボタン */
 .button.primary { background: var(--accent); color: var(--accent-ink); }
-.button.primary:hover { background: #ffb53d; }
+.button.primary:hover { background: #ffc64d; }
 .button.navy { background: var(--navy); color: var(--white); }
 .button.navy:hover { background: #082f4f; }
 .button.large { min-height: 58px; padding: 0 40px; font-size: 16px; }
@@ -1525,7 +1525,7 @@ img { max-width: 100%; }
 .ba-win b { color: #fff; background: linear-gradient(transparent 62%, rgba(245, 165, 36, 0.85) 62%, rgba(245, 165, 36, 0.85) 90%, transparent 90%); padding: 0 2px; }
 .ba-win small { color: rgba(255, 255, 255, 0.8); }
 .ba-burst { position: absolute; left: 50%; top: -26px; width: 64px; margin-left: -32px; overflow: visible; pointer-events: none; }
-.ba-burst path { fill: none; stroke: #f5a524; stroke-width: 3; stroke-linecap: round; }
+.ba-burst path { fill: none; stroke: #f6b52a; stroke-width: 3; stroke-linecap: round; }
 .ba-arrow { position: relative; z-index: 1; }
 /* 画面に入ると集中線がパッと出る。乗せるとまたパッと出る */
 .js .ba-list > li .ba-burst path { stroke-dasharray: 14; stroke-dashoffset: 14; }
@@ -1946,7 +1946,7 @@ img { max-width: 100%; }
 /* 掲載帯：窓の杜などに紹介された作品が横に流れる */
 .tw-press { position: absolute; left: 0; right: 0; bottom: 20px; z-index: 3; display: flex; align-items: stretch; height: 64px; background: rgba(255, 255, 255, 0.94); border-top: 1px solid #d9e6f2; border-bottom: 1px solid #d9e6f2; }
 .tw-press-label { flex: none; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 190px; padding: 0 28px 0 max(24px, calc((100% - 1200px) / 2)); background: var(--navy); color: #fff; }
-.tw-press-label span { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; color: #f5a623; }
+.tw-press-label span { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; color: #f6b52a; }
 .tw-press-label strong { font-size: 0.95rem; font-weight: 900; }
 .tw-press-view { position: relative; flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 48px, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(90deg, transparent, #000 48px, #000 calc(100% - 48px), transparent); }
 .tw-press-track { display: flex; align-items: center; width: max-content; height: 100%; margin: 0; padding: 0; list-style: none; animation: tw-press 30s linear infinite; }
@@ -2044,7 +2044,7 @@ img { max-width: 100%; }
 
 /* 横長：住所クリーナー（数字） */
 .bt-metric { grid-column: span 2; }
-.bt-metric .bt-link { --glow: #f5a524; }
+.bt-metric .bt-link { --glow: #f6b52a; }
 .bt .bt-metric { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: auto; padding-top: 12px; }
 .bt .bt-metric b { font-family: var(--display); font-size: clamp(2rem, 3.4vw, 2.9rem); font-weight: 800; line-height: 1; color: var(--accent); white-space: nowrap; }
 .bt .bt-metric i { font-style: normal; font-size: 1.6rem; color: #7d95ad; }
@@ -2072,7 +2072,7 @@ img { max-width: 100%; }
 .bt-cta { grid-column: span 2; }
 .bt-cta .bt-link { justify-content: center; border: 0; background: var(--accent); color: var(--accent-ink); }
 .bt-cta .bt-link::before { display: none; }
-.bt-cta .bt-link:hover { background: #ffb53d; }
+.bt-cta .bt-link:hover { background: #ffc64d; }
 .bt-cta-text { font-size: clamp(1.15rem, 1.8vw, 1.45rem); font-weight: 900; line-height: 1.5; }
 .bt-cta-btn { align-self: flex-start; margin-top: 14px; padding: 10px 20px; border-radius: 999px; background: var(--accent-ink); color: var(--white); font-size: 0.88rem; font-weight: 800; }
 

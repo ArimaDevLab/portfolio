@@ -66,7 +66,7 @@ export default function Home() {
   ].filter(Boolean) as { tag: string; name: string; price: string; unit: string; was?: string; note: string; href?: string }[];
 
   // 料金カードの差し色（ロゴの4色）
-  const TONE: Record<string, string> = { 診断: "#1f6fb8", プラグイン: "#6fa8dc", 運用サービス: "#f5a623", 買い切り: "#0b3f68" };
+  const TONE: Record<string, string> = { 診断: "#1f6fb8", プラグイン: "#6fa8dc", 運用サービス: "#f6b52a", 買い切り: "#0b3f68" };
 
   return (
     <main className="hm">
