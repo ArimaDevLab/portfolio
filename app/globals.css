@@ -380,7 +380,7 @@ img { max-width: 100%; }
 .contact .contact-mail { margin: 18px 0 0; font-family: var(--mono); font-size: 14px; color: #c9d8e6; }
 
 /* ---------- フッター ---------- */
-.site-footer { background: #fcd04f; border-top: 0; color: #172a3d; }
+.site-footer { background: var(--white); border-top: 1px solid var(--line); }
 .footer-inner {
   max-width: var(--max);
   margin: 0 auto;
@@ -391,11 +391,10 @@ img { max-width: 100%; }
   gap: 24px;
 }
 .footer-brand p { margin: 10px 0 0; font-size: 14px; }
-.footer-brand a:not(.brand) { color: var(--navy); text-underline-offset: 4px; }
+.footer-brand a:not(.brand) { color: var(--blue); text-underline-offset: 4px; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 14px; font-weight: 700; }
 .site-footer nav a { text-decoration: none; }
-.site-footer nav a { color: #172a3d; }
-.site-footer nav a:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 4px; }
+.site-footer nav a:hover { color: var(--blue); }
 .copy { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter) 32px; color: var(--muted); font-size: 12px; }
 
 /* ---------- 作品詳細 ---------- */
@@ -1049,9 +1048,10 @@ img { max-width: 100%; }
 .contact {
   position: relative;
   overflow: hidden;
+  color: #172a3d;
   background:
-    radial-gradient(45% 90% at 85% 0%, rgba(95, 170, 230, 0.45) 0%, rgba(95, 170, 230, 0) 70%),
-    linear-gradient(110deg, #0b3a62 0%, var(--navy) 50%, #12558f 100%);
+    radial-gradient(45% 90% at 85% 0%, rgba(255, 236, 160, 0.75) 0%, rgba(255, 236, 160, 0) 70%),
+    linear-gradient(110deg, #fcd04f 0%, #fbc63a 100%);
 }
 .contact-inner {
   max-width: var(--max);
@@ -1061,11 +1061,15 @@ img { max-width: 100%; }
   align-items: center;
   text-align: left;
 }
-.contact .eyebrow { color: var(--accent); }
+.contact .eyebrow { color: var(--navy); }
+.contact h2 { color: var(--navy); }
+.contact p { color: #3a3a2a; }
+.contact .button.primary { background: var(--navy); color: #fff; }
+.contact .button.primary:hover { background: #082f4f; }
 .contact h2 span { display: block; }
 .contact .contact-text > p:last-child { margin: 16px 0 0; max-width: none; }
 .contact-action { display: grid; gap: 12px; justify-items: start; }
-.contact .contact-mail { margin: 0; font-family: var(--sans); font-size: 13px; color: #b9c8d8; }
+.contact .contact-mail { margin: 0; font-family: var(--sans); font-size: 13px; color: #3a3a2a; }
 .contact .contact-mail a { color: inherit; text-underline-offset: 3px; }
 
 /* フッター */
@@ -1103,7 +1107,7 @@ img { max-width: 100%; }
   .js .about-text.is-active .about-illust img { animation: none; }
   .button.arrow::after { transition: none; }
 }
-.contact .contact-text .eyebrow { margin: 0 0 8px; max-width: none; color: var(--accent); }
+.contact .contact-text .eyebrow { margin: 0 0 8px; max-width: none; color: var(--navy); }
 .contact .contact-text h2 { margin: 0; }
 
 /* できること：乗せたカードが紺に。何も乗せていないときは1枚目が紺 */
