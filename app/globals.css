@@ -2127,3 +2127,11 @@ img { max-width: 100%; }
 @media (max-width: 420px) {
   .hd-bot { display: none; }
 }
+
+/* マスコットのアヒル */
+.duck-svg { overflow: visible; }
+.dk-all { transform-box: view-box; transform-origin: 70px 105px; animation: dk-bob 2.6s ease-in-out infinite; }
+.dk-eye { transform-box: fill-box; transform-origin: center; animation: dk-blink 5s infinite; }
+@keyframes dk-bob { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-4px) rotate(1.5deg); } }
+@keyframes dk-blink { 0%,94%,100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+@media (prefers-reduced-motion: reduce) { .dk-all, .dk-eye { animation: none; } }

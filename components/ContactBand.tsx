@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { site } from "@/site.config";
-import { Robot } from "./about/Doodles";
 
 // ページの最後に置く相談の帯
 export default function ContactBand() {
@@ -17,7 +16,6 @@ export default function ContactBand() {
         </div>
         <div className="contact-action">
           <span className="press">
-            <span className="press-bot" aria-hidden="true"><Robot /></span>
             <span className="press-pochi" aria-hidden="true">ポチッ</span>
             <span className="press-ripple" aria-hidden="true" />
             <Link className="button primary large arrow" href="/contact">

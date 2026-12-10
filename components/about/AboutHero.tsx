@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Robot } from "@/components/about/Doodles";
+import { Duck } from "@/components/about/Doodles";
 
 const WORDS = ["企画する", "仕様を書く", "AIに任せる", "確かめる", "公開する", "運転が好きな"];
 
@@ -69,7 +69,7 @@ export default function AboutHero({ lead, name }: { lead: string; name: string }
         </div>
         <div className="ab-hero-visual" onPointerMove={onMove} onPointerLeave={onLeave}>
           <div className="ab-photo is-robot" ref={card}>
-            <Robot className="ab-robot" />
+            <Duck className="ab-robot" />
             <span className="ab-photo-shine" aria-hidden="true" />
           </div>
         </div>

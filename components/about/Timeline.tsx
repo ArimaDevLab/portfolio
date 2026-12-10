@@ -3,12 +3,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { Robot } from "./Doodles";
+import { Duck } from "./Doodles";
 
 export type TLItem = { slug: string; title: string; date: string; cover: string; hobby: boolean; link?: string };
 
 const LINES = [
-  "トップの「進め方」から来ました",
+  "ようこそ、ahill へ",
   "まだまだ増えます",
   "ドライブ、また行きたいな",
   "いま筋トレ中…",
@@ -16,7 +16,7 @@ const LINES = [
   "あと何回押す？",
 ];
 
-/** つくったものを日付順に並べた年表。スクロールに合わせてロボットが線の上を進む */
+/** つくったものを日付順に並べた年表。スクロールに合わせてアヒルが線の上を進む */
 export default function Timeline({ items }: { items: TLItem[] }) {
   const wrap = useRef<HTMLDivElement>(null);
   const [p, setP] = useState(0);
@@ -58,8 +58,8 @@ export default function Timeline({ items }: { items: TLItem[] }) {
   return (
     <div className="tl" ref={wrap} style={{ "--p": p } as React.CSSProperties}>
       <div className="tl-line" aria-hidden="true"><span className="tl-fill" /></div>
-      <button type="button" className={`tl-robot${say ? " talking" : ""}`} onClick={talk} aria-label="ロボット（押すと話します）">
-        <Robot />
+      <button type="button" className={`tl-robot${say ? " talking" : ""}`} onClick={talk} aria-label="アヒル（押すと話します）">
+        <Duck />
         {say && <span className="tl-say">{say}</span>}
       </button>
       <ol className="tl-list">
