@@ -18,7 +18,9 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   const count = (cats: readonly { items: readonly { slug: string }[] }[]) =>
     cats.reduce((n, c) => n + c.items.filter((i) => getWork(i.slug)).length, 0);
-  const total = count(site.productCategories) + count(site.labCategories);
+  // 両方に載せている作品があるので、同じものは1本と数える
+  const slugs = new Set([...site.productCategories, ...site.labCategories].flatMap((c) => c.items.map((i) => i.slug)));
+  const total = [...slugs].filter((s) => getWork(s)).length;
   const kintoneCount = count(site.productCategories.filter((c) => c.key === "kintone"));
   const stats = [
     { n: total, unit: "本", label: "公開・試作したプロダクト" },

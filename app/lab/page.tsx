@@ -9,7 +9,7 @@ import { site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: `作品集 | ${site.name}`,
-  description: "ブラウザ拡張・配信ツール・ゲームなど、仕事の外で作ったものをまとめました。",
+  description: "ブラウザ拡張・配信ツール・ゲーム、仕事で使える無料のサンプルやツールをまとめました。",
 };
 
 export default function LabPage() {
@@ -27,7 +27,7 @@ export default function LabPage() {
       <RevealObserver />
       <section className="lab-hero">
         <div className="section-inner">
-          <SectionHead eyebrow="LAB" title="作品集" lead="ブラウザ拡張、配信ツール、子どもと遊べるゲームなど、仕事の外で作ったものです。ツールやゲームは無料で公開しています（運用サービスのみ有料です）。" />
+          <SectionHead eyebrow="LAB" title="作品集" lead="ブラウザ拡張、配信ツール、子どもと遊べるゲームなど、仕事の外で作ったもの、仕事で使える無料のサンプルやツールをまとめました。" />
         </div>
       </section>
       <section className="section works lab-body">

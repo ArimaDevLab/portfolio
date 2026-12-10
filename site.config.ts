@@ -110,8 +110,10 @@ export const site = {
       { slug: "onstayly", name: "いるだけの町" },
       { slug: "crowd-tag", name: "Crowd Tag" },
     ] },
-    { key: "service", label: "運用サービス", lead: "ツールではなく、続けて支える仕事", items: [
-      { slug: "gielve", name: "ジエルブ（歯科医院向け）", isNew: true },
+    { key: "biz", label: "仕事まわり", lead: "kintoneや書類まわりの、無料で使えるサンプルとツール", items: [
+      { slug: "kintone-business-days", name: "営業日計算サンプルJS（kintone）" },
+      { slug: "pdf-seamless", name: "PDFシームレス" },
+      { slug: "jp-address-api", name: "住所正規化・英語表記API" },
     ] },
   ],
   contactFormEndpoint: "https://formspree.io/f/mkjjeybd",
