@@ -7,7 +7,7 @@ import { site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: `お知らせ | ${site.name}`,
-  description: "Arima Dev Lab のリリース情報、お知らせ、kintone の開発で分かったことをまとめた開発メモです。",
+  description: "ahill のリリース情報、お知らせ、kintone の開発で分かったことをまとめた開発メモです。",
 };
 
 export default function NewsPage() {

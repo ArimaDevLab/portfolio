@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 58 56"><rect x="10" y="10" width="20" height="20" rx="5" fill="#0b3f68"/><rect x="34" y="10" width="20" height="20" rx="5" fill="#1f6fb8"/><rect x="10" y="34" width="20" height="20" rx="5" fill="#5fa3df"/><rect x="37" y="30" width="20" height="20" rx="5" fill="#f5a524" stroke="#fff" stroke-width="2.6" paint-order="stroke" transform="rotate(10 47 40)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 380 108" role="img" aria-label="ahill">
+<title>ahill</title>
+  <g fill="none" stroke="#1F2937" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="92" cy="25" r="20"/>
+    <path d="M80,42 C72,52 50,58 32,56 C24,55 20,50 16,47 C8,55 4,68 8,80 C14,96 32,103 55,103 C80,103 112,100 118,85 C122,72 108,64 100,58 C95,54 92,49 93,45"/>
+    <path d="M42,78 Q62,64 86,74 Q64,90 42,78 Z"/>
+  </g>
+  <path d="M111,21 Q127,19 132,27 Q127,34 112,32" fill="none" stroke="#E8A317" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="98" cy="20" r="2.8" fill="#1F2937"/>
+  <g fill="none" stroke="#1F2937" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="211" cy="62" r="22.5"/>
+    <path d="M233.5,39.5 V84.5"/>
+    <path d="M259,14.5 V84.5 M259,60 a20,20 0 0 1 40,0 V84.5"/>
+    <path d="M323,39.5 V84.5"/>
+    <path d="M345,14.5 V84.5 M367,14.5 V84.5"/>
+  </g>
+  <circle cx="323" cy="18" r="5.5" fill="#1F2937"/>
+</svg>

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title: site.title,
     description: site.description,
     locale: "ja_JP",
-    images: [{ url: "/og-2.jpg", width: 1200, height: 630, alt: "Arima Dev Lab｜kintoneの手作業を、カスタマイズで仕組みに。" }],
+    images: [{ url: "/og-2.jpg", width: 1200, height: 630, alt: "ahill｜kintoneの手作業を、カスタマイズで仕組みに。" }],
   },
   twitter: { card: "summary_large_image", title: site.title, description: site.description, images: ["/og-2.jpg"] },
 };
@@ -55,8 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="header-inner">
             <Link href="/" className="brand">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo.svg" alt="" width={34} height={33} />
-              <span>{site.name}</span>
+              <img src="/logo.svg" alt={site.name} width={120} height={34} />
             </Link>
             <nav aria-label="メインメニュー">
               {nav.map((n) => (
@@ -79,8 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="footer-inner">
             <Link href="/" className="brand">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo.svg" alt="" width={30} height={29} />
-              <span>{site.name}</span>
+              <img src="/logo.svg" alt={site.name} width={106} height={30} />
             </Link>
             <nav aria-label="フッターメニュー">
               {[...nav, { href: "/lab", label: "作品集" }].map((n) => (

@@ -1,7 +1,7 @@
 // サイト全体の文言はここで変更できます。
 export const site = {
-  name: "Arima Dev Lab",
-  title: "Arima Dev Lab | kintoneのカスタマイズ・プラグイン開発",
+  name: "ahill",
+  title: "ahill | kintoneのカスタマイズ・プラグイン開発",
   description:
     "kintoneのカスタマイズJS・プラグイン開発と、Zapier・Makeなどとの連携を、企画・仕様設計から導入まで一人で担当します。実装にはAI（Claude Code）を活用し、短期間で形にします。",
 
@@ -202,7 +202,7 @@ export const site = {
 
   // 「私について」ページ（/about）
   profile: {
-    lead: "Arima Dev Lab として、kintoneのカスタマイズやプラグインを中心に、業務の手作業を仕組みに置き換える道具を、企画から公開まで一人でつくっています。",
+    lead: "ahill（アヒル）として、kintoneのカスタマイズやプラグインを中心に、業務の手作業を仕組みに置き換える道具を、企画から公開まで一人でつくっています。",
     points: [
       { title: "決めるのは人、書くのはAI", body: "何をつくるか、どう動くべきか、何を正解とするかは自分で決め、仕様書とテストにしてから実装をAIに任せます。" },
       { title: "確かめてから出す", body: "評価用のデータや、調整に使っていないデータで動きを確かめ、分からないことは分からないと書いてから公開します。" },

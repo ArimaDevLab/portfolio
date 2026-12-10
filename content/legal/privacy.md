@@ -1,10 +1,10 @@
 ---
 title: "プライバシーポリシー"
 updated: "2026年12月9日"
-description: "Arima Dev Lab のサイトとソフトウェアにおける、個人情報の取り扱いについてです。"
+description: "ahill（アヒル）のサイトとソフトウェアにおける、個人情報の取り扱いについてです。"
 ---
 
-Arima Dev Lab（以下「当方」）は、このサイトとソフトウェアについて、次のとおり個人情報を取り扱います。
+ahill（アヒル）（以下「当方」）は、このサイトとソフトウェアについて、次のとおり個人情報を取り扱います。
 
 ## 1. このサイトで取得する情報
 
@@ -37,7 +37,7 @@ Arima Dev Lab（以下「当方」）は、このサイトとソフトウェア�
 
 ## 6. お問い合わせ
 
-Arima Dev Lab　arima.dev.lab@outlook.jp
+ahill（アヒル）　arima.dev.lab@outlook.jp
 
 ## 7. 改定
 

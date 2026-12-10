@@ -28,7 +28,7 @@ type Props = {
 const INTERVAL = 6500;
 
 export default function HeroSlider({ intro, slides, stats = [] }: Props) {
-  const total = slides.length + 1; // 0 枚目は Arima Dev Lab の紹介
+  const total = slides.length + 1; // 0 枚目は ahill の紹介
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const [reduced, setReduced] = useState(false);
@@ -170,7 +170,7 @@ export default function HeroSlider({ intro, slides, stats = [] }: Props) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/logo.svg" alt="" width={44} height={42} />
             </span>
-            <span className="hs-thumb-cap">Arima Dev Lab</span>
+            <span className="hs-thumb-cap">ahill</span>
           </button>
           {slides.map((s, i) => (
             <button key={s.key} type="button" className={`hs-thumb${index === i + 1 ? " on" : ""}`} aria-current={index === i + 1} onClick={() => go(i + 1)}>

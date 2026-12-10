@@ -46,7 +46,7 @@ export default function ServiceRing({ headline, accent, lead, bubbles, items }: 
         </svg>
         <div className="sr-core">
           <small>kintoneの相談窓口</small>
-          <b>Arima<br />Dev Lab</b>
+          <b>ahill</b>
           <span>kintone専門</span>
         </div>
         <ul className="sr-nodes">
