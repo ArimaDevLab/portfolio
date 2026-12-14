@@ -33,6 +33,7 @@ export const site = {
     showcase: [
       { key: "check", label: "ガバナンス診断", title: "kintone 環境 健康診断レポート（デモ用の架空のデータ）", href: "/works/kintone-check", video: "/home/demo-check.mp4", img: "/home/demo-check-poster.webp", alt: "健康診断レポートの画面。サマリー、アプリ一覧、依存関係図を順に見せる動画" },
       { key: "address", label: "住所クリーナー", title: "住所の一括正規化（kintone）", href: "/works/address-cleaner", img: "/home/demo-address.webp", alt: "住所の一括正規化の確認画面。変更前と変更後を並べて表示" },
+      { key: "numbering", label: "自動採番", title: "kintone 自動採番プラグイン（見積書アプリの例）", href: "/works/kintone-auto-numbering", img: "/home/demo-numbering.webp", alt: "見積書アプリの一覧。見積番号の列に、Q-202612-0001 の形式で番号が付いている。下に番号の書式の設定画面がある。" },
       { key: "redact", label: "黒塗り添付", title: "添付する前に個人情報を黒塗り", href: "/works/kintone-redact", img: "/home/demo-redact.webp", alt: "問い合わせ画面の個人情報を自動で黒塗りした例" },
     ],
     products: [
