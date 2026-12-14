@@ -427,6 +427,23 @@ img { max-width: 100%; }
 .prose th, .prose td { padding: 11px 14px; border-bottom: 1px solid var(--line); text-align: left; }
 .prose th { background: var(--mist); color: var(--navy); font-weight: 700; }
 .prose strong { color: var(--navy); }
+.prose h3 { margin: 2em 0 0.5em; font-size: 1.1rem; font-weight: 800; line-height: 1.6; color: var(--navy); }
+.prose blockquote { margin: 1.6em 0; padding: 12px 18px; border-left: 4px solid var(--line); background: var(--mist); border-radius: 0 8px 8px 0; }
+.prose blockquote p { margin: 0; }
+/* 列の多い表は、狭い画面では横にスクロールさせる */
+@media (max-width: 640px) {
+  .prose table { display: block; overflow-x: auto; }
+}
+
+/* 作品の下のページ（導入手順・よくある質問など） */
+.work-sub-parent { margin: 24px 0 0; color: var(--blue); font-size: 14px; font-weight: 700; }
+.work-sub-parent + h1 { margin-top: 4px; }
+.work-subnav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0 8px; padding: 0; }
+.work-subnav a,
+.work-subnav span { display: inline-block; padding: 2px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; line-height: 1.9; }
+.work-subnav a { background: var(--sky); color: var(--navy); text-decoration: none; }
+.work-subnav a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.work-subnav span { background: var(--navy); color: #fff; }
 
 /* ---------- スクロールで出てくる演出 ---------- */
 .js [data-reveal] {

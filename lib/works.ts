@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
-import { marked } from "marked";
+import { renderMarkdown } from "./markdown";
 
 const DIR = path.join(process.cwd(), "content", "works");
 
@@ -81,7 +81,7 @@ function read(file: string): Work {
     highlights: [...content.matchAll(/^##\s+(.+)$/gm)].map((m) => m[1].trim()).filter((h) => !SKIP_HEADINGS.test(h)).slice(0, 3),
     firstImage: content.match(/!\[[^\]]*\]\(([^)\s]+)/)?.[1],
     order: typeof data.order === "number" ? data.order : undefined,
-    html: marked.parse(content, { async: false }) as string,
+    html: renderMarkdown(content),
   };
 }
 

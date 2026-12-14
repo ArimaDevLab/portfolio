@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getNews } from "@/lib/news";
+import { getAllWorkPages } from "@/lib/workPages";
 import { getWorks } from "@/lib/works";
 import { site } from "@/site.config";
 
@@ -26,11 +27,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly",
     priority: kintone.has(w.slug) ? 0.9 : 0.5,
   }));
+  const published = new Set(getWorks().map((w) => w.slug));
+  const workPages: MetadataRoute.Sitemap = getAllWorkPages()
+    .filter((p) => published.has(p.work))
+    .map((p) => ({
+      url: `${BASE}/works/${p.work}/${p.page}`,
+      changeFrequency: "monthly",
+      priority: kintone.has(p.work) ? 0.7 : 0.4,
+    }));
   const news: MetadataRoute.Sitemap = getNews().map((n) => ({
     url: `${BASE}/news/${n.slug}`,
     lastModified: n.date || undefined,
     changeFrequency: "yearly",
     priority: 0.3,
   }));
-  return [...pages, ...works, ...news];
+  return [...pages, ...works, ...workPages, ...news];
 }
