@@ -29,7 +29,7 @@
 
 ## 購入の流れ
 
-1. **お問い合わせ:** [お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfVmwsB3dRHxVDVtvQLqidXu7C8bmglsHCIfrHBXlcXqm0u9w/viewform)から「購入の見積」を選んで送信してください。kintone のドメイン（例: `example.cybozu.com`）をご記入ください。
+1. **お問い合わせ:** [お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfVmwsB3dRHxVDVtvQLqidXu7C8bmglsHCIfrHBXlcXqm0u9w/viewform)から、対象のプラグインに「自動採番」、お問い合わせの種類に「購入の見積」を選んで送信してください。kintone のドメイン（例: `example.cybozu.com`）をご記入ください。
 2. **お見積:** 見積書をメールでお送りします。
 3. **ご請求:** ご注文のご連絡をいただいたら、請求書をメールでお送りします。
 4. **お支払い:** 請求書に記載の口座へお振り込みください。

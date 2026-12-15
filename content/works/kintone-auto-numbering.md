@@ -124,7 +124,7 @@ kintone には、1 つのアプリにつき 1 日に実行できる API リク�
 
 有料版は、決済サービスを使わず、お問い合わせからの請求書払いでお求めいただけます。
 
-1. [お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfVmwsB3dRHxVDVtvQLqidXu7C8bmglsHCIfrHBXlcXqm0u9w/viewform)から「購入の見積」を送信する（kintone のドメインをご記入ください）
+1. [お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfVmwsB3dRHxVDVtvQLqidXu7C8bmglsHCIfrHBXlcXqm0u9w/viewform)から、対象のプラグインに「自動採番」、お問い合わせの種類に「購入の見積」を選んで送信する（kintone のドメインをご記入ください）
 2. 見積書をメールで受け取る
 3. ご注文のご連絡のあと、請求書をメールで受け取る
 4. 銀行振込でお支払い

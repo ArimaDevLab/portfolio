@@ -40,6 +40,7 @@ export const site = {
       { slug: "kintone-check", name: "ガバナンス診断", line: "全アプリを読み取り専用で巡回し、健康診断レポートに。", tag: "モニター募集中", img: "check", alt: "紺色のラメの写真" },
       { slug: "address-cleaner", name: "住所クリーナー", line: "住所の表記ゆれを、一覧からまとめて整える。", tag: "モニター募集中", img: "address", alt: "青とピンクの層の写真" },
       { slug: "kintone-auto-numbering", name: "自動採番プラグイン", line: "CSV・一括登録でも、重複なく番号を付ける。", tag: "無料版あり", img: "numbering", alt: "緑の帯が重なる抽象的な画像" },
+      { slug: "kintone-list-highlight", name: "条件で色付けプラグイン", line: "条件を選ぶだけで、PCとスマホの一覧に色を付ける。", tag: "無料版あり", img: "highlight", alt: "黄色から赤紫へ横の帯が重なる抽象的な画像" },
       { slug: "kintone-redact", name: "黒塗り添付", line: "添付する前に、個人情報を自動で黒塗り。", tag: "試作", img: "redact", alt: "黒とオレンジの曲面の写真" },
       { slug: "pdf-compare-viewer", name: "PDF並べて比較ビューア", line: "添付のPDFを、1画面で並べて比べる。", tag: "プラグイン", img: "pdf", alt: "白いラメの写真" },
       { slug: "passbook-ocr", name: "通帳OCR転記ツール", line: "通帳の画像を、パソコンの中だけでCSVに。", tag: "買い切り", img: "ocr", alt: "薄紫の筋の写真" },
@@ -76,6 +77,7 @@ export const site = {
       { slug: "kintone-cross-search", name: "kintone横断検索" },
       { slug: "kintone-redact", name: "黒塗り添付プラグイン" },
       { slug: "kintone-auto-numbering", name: "自動採番プラグイン" },
+      { slug: "kintone-list-highlight", name: "条件で色付けプラグイン" },
       { slug: "kintone-business-days", name: "営業日計算サンプルJS" },
     ] },
     { key: "local", label: "ローカルツール", lead: "書類やデータを外に出さず、パソコンの中で完結するツール", more: { href: "/local", label: "ローカルツールの紹介ページへ" }, items: [

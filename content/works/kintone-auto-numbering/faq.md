@@ -113,7 +113,7 @@ CSV の読み込みや API で登録したときは、プラグインが動か�
 
 ### 見積書がほしい
 
-[お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfVmwsB3dRHxVDVtvQLqidXu7C8bmglsHCIfrHBXlcXqm0u9w/viewform)で「購入の見積」を選んで送信してください。見積書をメールでお送りします。宛名の指定がある場合は、フォームの「請求書の宛名」にご記入ください。
+[お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfVmwsB3dRHxVDVtvQLqidXu7C8bmglsHCIfrHBXlcXqm0u9w/viewform)で、対象のプラグインに「自動採番」、お問い合わせの種類に「購入の見積」を選んで送信してください。見積書をメールでお送りします。宛名の指定がある場合は、フォームの「請求書の宛名」にご記入ください。
 
 ### 適格請求書（インボイス）に対応していますか？
 
