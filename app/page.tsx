@@ -57,16 +57,15 @@ export default function Home() {
   // 料金の目安は、料金ページと同じ設定から取る
   const plan = site.pricing.plans[0];
   const addr = site.pricing.products.find((p) => p.key === "address-cleaner");
-  const ocr = site.pricing.products.find((p) => p.key === "passbook-ocr");
   const prices = [
     { tag: "診断", name: plan.name, price: plan.price, unit: "", was: plan.was, note: plan.priceNote },
     addr && { tag: "プラグイン", name: "住所クリーナー", price: "3,000円〜", unit: "/ 月", note: addr.badge ?? "", href: addr.href },
-    { tag: "運用サービス", name: "ジエルブ（MEO）", price: "3,980円", unit: "/ 月", note: "モニター価格・先着10院・初期費用0円", href: "/works/gielve" },
-    ocr && { tag: "買い切り", name: "通帳OCR転記ツール", price: "14,800円", unit: "", note: "買い切り・1ライセンス。体験版もあります", href: ocr.href },
+    { tag: "無料版あり", name: "自動採番プラグイン", price: "15,000円", unit: "（税込）", note: "有料版は買い切り・1 kintoneドメイン。無料版があります", href: "/works/kintone-auto-numbering" },
+    { tag: "無料版あり", name: "条件で色付けプラグイン", price: "9,800円", unit: "（税込）", note: "有料版は買い切り・1 kintoneドメイン。無料版があります", href: "/works/kintone-list-highlight" },
   ].filter(Boolean) as { tag: string; name: string; price: string; unit: string; was?: string; note: string; href?: string }[];
 
   // 料金カードの差し色（ロゴの4色）
-  const TONE: Record<string, string> = { 診断: "#1f6fb8", プラグイン: "#6fa8dc", 運用サービス: "#f6b52a", 買い切り: "#0b3f68" };
+  const TONE: Record<string, string> = { 診断: "#1f6fb8", プラグイン: "#6fa8dc", 無料版あり: "#0b3f68" };
 
   return (
     <main className="hm">
@@ -175,7 +174,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <p className="hm-tax">価格は税別です（ジエルブは紹介ページの表記に従います）。</p>
+          <p className="hm-tax">診断・住所クリーナーは税別、自動採番・色付けは税込の価格です。</p>
         </div>
       </section>
 
