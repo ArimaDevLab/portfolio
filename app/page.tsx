@@ -2,6 +2,7 @@ import Link from "next/link";
 import ContactBand from "@/components/ContactBand";
 import HeroShowcase from "@/components/HeroShowcase";
 import RevealObserver from "@/components/RevealObserver";
+import TechMarquee from "@/components/TechMarquee";
 import { fmtDate, getNews, KIND_LABEL } from "@/lib/news";
 import { getWork, getWorks } from "@/lib/works";
 import { site } from "@/site.config";
@@ -134,6 +135,9 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      {/* 使用技術のロゴ帯 */}
+      <TechMarquee />
 
       {/* 3つの約束 */}
       <section className="hm-sec">
