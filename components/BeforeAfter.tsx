@@ -65,7 +65,7 @@ export default function BeforeAfter({ items }: { items: BA[] }) {
                 {look.size === "metric" && amount ? (
                   <span className="bt-metric">
                     <b>{amount}</b><i aria-hidden="true">→</i><b>{time}</b>
-                    <small>テスト用kintoneでの実測</small>
+                    <small>テスト用Kintoneでの実測</small>
                   </span>
                 ) : look.size === "zero" && look.big ? (
                   <span className="bt-zero"><b>{look.big}</b><span>{look.unit}</span></span>

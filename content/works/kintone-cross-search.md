@@ -1,10 +1,10 @@
 ---
-title: "kintone横断検索（タブ無し検索 for kintone）"
+title: "Kintone横断検索（タブ無し検索 for Kintone）"
 date: 2026-11-07
-summary: "kintoneの画面の文字をAltを押しながら囲むだけで、設定した複数のアプリのレコードをまとめて検索できるカスタマイズJS。"
+summary: "Kintoneの画面の文字をAltを押しながら囲むだけで、設定した複数のアプリのレコードをまとめて検索できるカスタマイズJS。"
 cover: /works/kintone-cross-search.png
 url: ""
-tags: ["kintone", "カスタマイズJS", "試作"]
+tags: ["Kintone", "カスタマイズJS", "試作"]
 order: 7
 before: "アプリを1つずつ開いて、それぞれで検索する"
 after: "画面の文字を囲むだけで、複数のアプリをまとめて検索"
@@ -12,7 +12,7 @@ win: "複数アプリを一度に"
 draft: false
 ---
 
-kintoneのどの画面からでも、設定した複数のアプリのレコードをまとめて検索できるカスタマイズJSです。Chrome拡張「タブ無し検索（Seamless Region Search）」の「Altを押しながらドラッグで囲んで検索」を、kintone向けに作り変えました。
+Kintoneのどの画面からでも、設定した複数のアプリのレコードをまとめて検索できるカスタマイズJSです。Chrome拡張「タブ無し検索（Seamless Region Search）」の「Altを押しながらドラッグで囲んで検索」を、Kintone向けに作り変えました。
 
 ## 使い方
 
@@ -35,8 +35,8 @@ kintoneのどの画面からでも、設定した複数のアプリのレコー�
 ## 入れ方
 
 1. JSファイルの先頭にある設定に、検索したいアプリのIDを書きます。検索するフィールドの指定や、ゲストスペースのアプリにも対応しています。
-2. kintoneシステム管理の「JavaScript / CSSでカスタマイズ」に、PC用のJavaScriptファイルとして追加します。
+2. Kintoneシステム管理の「JavaScript / CSSでカスタマイズ」に、PC用のJavaScriptファイルとして追加します。
 
 ## いまの状況
 
-v0.1の試作です。模擬のkintone画面で動作を確かめた段階で、実際のkintone環境での確認はこれからです。今後は、テーブル内のフィールドの検索、スマホ版への対応、設定画面の追加などを考えています。
+v0.1の試作です。模擬のKintone画面で動作を確かめた段階で、実際のKintone環境での確認はこれからです。今後は、テーブル内のフィールドの検索、スマホ版への対応、設定画面の追加などを考えています。

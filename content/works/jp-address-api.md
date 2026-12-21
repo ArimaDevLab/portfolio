@@ -70,7 +70,7 @@ draft: false
 
 ### よくある質問
 
-**kintone で使いたいのですが？** kintone 向けには、画面から使えるプラグイン「[住所クリーナー for kintone](/works/address-cleaner)」があります。日本円・請求書払いでご契約いただけます。
+**Kintone で使いたいのですが？** Kintone 向けには、画面から使えるプラグイン「[住所クリーナー for Kintone](/works/address-cleaner)」があります。日本円・請求書払いでご契約いただけます。
 
 **1回とはどう数えますか？** 住所1つで1回です。バッチで50件送った場合は50回と数えます。
 

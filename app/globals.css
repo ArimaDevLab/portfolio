@@ -1018,7 +1018,7 @@ img { max-width: 100%; }
 .card-tags li.hot { background: var(--accent); color: var(--accent-ink); }
 .card-tags li.plain { background: var(--white); color: #13263a; }
 
-/* プロダクト：kintone のカード */
+/* プロダクト：Kintone のカード */
 .work-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 .card { border-color: #e3e9f0; border-radius: 20px; }
 .thumb { aspect-ratio: 16 / 10; }

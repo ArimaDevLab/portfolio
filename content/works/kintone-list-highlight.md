@@ -1,12 +1,12 @@
 ---
-title: "kintone 条件で色付けプラグイン"
+title: "Kintone 条件で色付けプラグイン"
 date: 2026-12-15
-summary: "「点検日が過ぎた」「期限まで3日以内」などの条件を選ぶだけで、PCとスマホのkintoneの一覧の行やセルに色を付けるプラグイン。JavaScriptは不要です。無料版あり。"
+summary: "「点検日が過ぎた」「期限まで3日以内」などの条件を選ぶだけで、PCとスマホのKintoneの一覧の行やセルに色を付けるプラグイン。JavaScriptは不要です。無料版あり。"
 cover: /works/kintone-list-highlight/screenshot-list-highlighted.png
 image: /works/kintone-list-highlight/screenshot-list-highlighted.png
 cover_alt: "点検日が過ぎた行が赤、3 日以内の行が黄、金額のセルが青になった一覧"
 url: ""
-tags: ["kintone", "プラグイン", "無料版あり"]
+tags: ["Kintone", "プラグイン", "無料版あり"]
 order: 4
 draft: false
 ---
@@ -16,10 +16,10 @@ draft: false
 
 - **相対日付に対応しています。** 「今日から N 日以内」「過ぎた」「今日」を、毎日書き換えなくても今日を基準に判定します。
 - **PC とスマホの両方に色が付きます。** 同じ設定で、PC の一覧とモバイルの一覧に色が付きます（有料版は詳細画面にも）。
-- **kintone の公式の API だけで色を付けます。** kintone の画面の内部の作りに頼らないので、kintone のアップデートで壊れにくい作りです。
-- **外部のサーバーには通信しません。** すべて kintone の中で動きます。
+- **Kintone の公式の API だけで色を付けます。** Kintone の画面の内部の作りに頼らないので、Kintone のアップデートで壊れにくい作りです。
+- **外部のサーバーには通信しません。** すべて Kintone の中で動きます。
 
-**ダウンロード:** [無料版の ZIP](/downloads/kintone-list-highlight-free.zip) ／ 有料版: 9,800円（税込）（1 kintone ドメイン・買い切り）
+**ダウンロード:** [無料版の ZIP](/downloads/kintone-list-highlight-free.zip) ／ 有料版: 9,800円（税込）（1 Kintone ドメイン・買い切り）
 
 [導入手順](/works/kintone-list-highlight/setup) ／ [料金と購入の流れ](/works/kintone-list-highlight/pricing) ／ [よくある質問](/works/kintone-list-highlight/faq) ／ [変更履歴](/works/kintone-list-highlight/changelog)
 
@@ -31,10 +31,10 @@ draft: false
 
 ## 安全性（社内での説明にお使いください）
 
-- **外部への通信はしません。** 通信先は、お使いの kintone だけです。
-- **データはすべてお使いの kintone の中にあります。** 色のルールは kintone のプラグイン設定に保存します。レコードの値は書き換えません。
+- **外部への通信はしません。** 通信先は、お使いの Kintone だけです。
+- **データはすべてお使いの Kintone の中にあります。** 色のルールは Kintone のプラグイン設定に保存します。レコードの値は書き換えません。
 - **API トークンは使いません。** ログインしている人の権限で動きます。
-- **一覧や詳細の画面では、REST API を使いません。** 色は、画面を開いたときに kintone から受け取るレコードの値で判定するため、一覧を開いても API のリクエスト数は増えません。
+- **一覧や詳細の画面では、REST API を使いません。** 色は、画面を開いたときに Kintone から受け取るレコードの値で判定するため、一覧を開いても API のリクエスト数は増えません。
 - REST API を使うのは、設定画面だけです。
 
 | 使う API | 使う場面 |
@@ -52,8 +52,8 @@ draft: false
 | ルールの数 | 3 つまで | 無制限 |
 | 1 つのルールに複数の条件（すべて満たす / いずれかを満たす） | －（条件 1 つ） | ○ |
 | PC・モバイルのレコード詳細画面で色付け | － | ○ |
-| 価格 | 無料 | 9,800円（税込）（1 kintone ドメイン・買い切り） |
-| 使える範囲 | 個人・商用を問わず無料で使えます（再配布・転売は不可） | 1 kintone ドメイン。同じ会社の開発・テスト用のドメインは追加料金なし。アプリの数に制限なし |
+| 価格 | 無料 | 9,800円（税込）（1 Kintone ドメイン・買い切り） |
+| 使える範囲 | 個人・商用を問わず無料で使えます（再配布・転売は不可） | 1 Kintone ドメイン。同じ会社の開発・テスト用のドメインは追加料金なし。アプリの数に制限なし |
 | アップデートとサポート | アップデートは随時（保証なし）。個別のサポートはありません。不具合のご報告は[お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfVmwsB3dRHxVDVtvQLqidXu7C8bmglsHCIfrHBXlcXqm0u9w/viewform)で受け付けます | 購入から1年間のアップデートとメールサポート。2年目以降の延長は任意（年3,000円（税込）） |
 
 有料版で作った設定（ルールが 4 つ以上、条件が 2 つ以上のルール）を無料版で開くと、無料版で使えるところまでで色を付けます。上から 3 つのルールのうち、条件が 1 つのルールだけを使います。
@@ -119,7 +119,7 @@ draft: false
 
 有料版は、決済サービスを使わず、お問い合わせからの請求書払いでお求めいただけます。
 
-1. [お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfVmwsB3dRHxVDVtvQLqidXu7C8bmglsHCIfrHBXlcXqm0u9w/viewform)から、対象のプラグインに「条件で色付け」、お問い合わせの種類に「購入の見積」を選んで送信する（kintone のドメインをご記入ください）
+1. [お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSfVmwsB3dRHxVDVtvQLqidXu7C8bmglsHCIfrHBXlcXqm0u9w/viewform)から、対象のプラグインに「条件で色付け」、お問い合わせの種類に「購入の見積」を選んで送信する（Kintone のドメインをご記入ください）
 2. 見積書をメールで受け取る
 3. ご注文のご連絡のあと、請求書をメールで受け取る
 4. 銀行振込でお支払い

@@ -7,7 +7,7 @@ import { site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: `お知らせ | ${site.name}`,
-  description: "ahill のリリース情報、お知らせ、kintone の開発で分かったことをまとめた開発メモです。",
+  description: "ahill のリリース情報、お知らせ、Kintone の開発で分かったことをまとめた開発メモです。",
 };
 
 export default function NewsPage() {
@@ -19,7 +19,7 @@ export default function NewsPage() {
         <div className="section-inner">
           <p className="eyebrow">NEWS</p>
           <h1>お知らせ</h1>
-          <p className="lead">新しいプロダクトの公開や、kintone の開発で分かったことのメモをまとめています。</p>
+          <p className="lead">新しいプロダクトの公開や、Kintone の開発で分かったことのメモをまとめています。</p>
         </div>
       </section>
       <section className="section news-page">

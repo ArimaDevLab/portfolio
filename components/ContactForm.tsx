@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 
-export const MONITOR = "kintone健康診断のモニター申し込み（無料）";
+export const MONITOR = "Kintone健康診断のモニター申し込み（無料）";
 export const LOCAL = "ローカルツールの導入相談";
 export const ADDRESS_MONITOR = "住所クリーナーのモニター申し込み（初回データ整備パック無料）";
-const TOPICS = [MONITOR, ADDRESS_MONITOR, "kintoneのカスタマイズ・プラグイン開発", "kintoneアプリの診断・見直し", "外部サービスとの連携", LOCAL, "その他"];
+const TOPICS = [MONITOR, ADDRESS_MONITOR, "Kintoneのカスタマイズ・プラグイン開発", "Kintoneアプリの診断・見直し", "外部サービスとの連携", LOCAL, "その他"];
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -95,7 +95,7 @@ export default function ContactForm({ endpoint, email, initialTopic }: { endpoin
       {monitor && (
         <div className="field">
           <label htmlFor="apps">
-            kintoneのアプリのだいたいの数<span className="req">必須</span>
+            Kintoneのアプリのだいたいの数<span className="req">必須</span>
           </label>
           <select id="apps" name="apps" required defaultValue="">
             <option value="" disabled>選んでください</option>
@@ -136,7 +136,7 @@ export default function ContactForm({ endpoint, email, initialTopic }: { endpoin
               ? "例：顧客管理アプリの住所が、全角・半角や「丁目」の書き方がばらばらで、建物名も同じ欄に入っている。など、今の住所の入り方を書いてください（実際の住所は書かないでください）"
               : monitor
               ? "例：アプリが増えすぎて、どれが使われているか分からない。退職した人が管理者のままのアプリがありそう。など、気になっていることを書いてください"
-              : "例：取引先ごとに違う締め日から支払日を自動で出したい。kintoneの申請アプリから、承認されたらSlackに通知したい。など"
+              : "例：取引先ごとに違う締め日から支払日を自動で出したい。Kintoneの申請アプリから、承認されたらSlackに通知したい。など"
           }
         />
       </div>

@@ -5,7 +5,7 @@ import "./pricing.css";
 
 export const metadata: Metadata = {
   title: `料金 | ${site.name}`,
-  description: "kintone健康診断（モニター無料）、ちょい改修パック、連携・業務改善プロジェクト、保守プランの料金の目安です。",
+  description: "Kintone健康診断（モニター無料）、ちょい改修パック、連携・業務改善プロジェクト、保守プランの料金の目安です。",
 };
 
 const MONITOR_HREF = "/contact?topic=monitor";
@@ -21,7 +21,7 @@ export default function PricingPage() {
           <h1>「いくらかかるか分からない」を、<br />なくしたいので。</h1>
           <p className="pr-lead">よくあるご依頼の目安を載せています。正式な金額は、30分のヒアリングのあとにお見積もりでお伝えします。ヒアリングとお見積もりは無料です。</p>
           <Link className="pr-mon" href="#monitor">
-            kintone健康診断のモニターを募集しています <b>先着{m.slots}社 無料・{m.until}まで</b>
+            Kintone健康診断のモニターを募集しています <b>先着{m.slots}社 無料・{m.until}まで</b>
           </Link>
         </div>
       </section>
@@ -53,7 +53,7 @@ export default function PricingPage() {
 
           <div className="pr-moni" id="monitor">
             <p className="pr-eb">モニター募集</p>
-            <h2>kintone健康診断を、無料で。</h2>
+            <h2>Kintone健康診断を、無料で。</h2>
             <p className="pr-sub">先着{m.slots}社・{m.until}まで。打ち合わせなしで、申し込みから約1週間でレポートをお届けします。</p>
             <ol className="pr-mflow">
               {p.monitorFlow.map((s, i) => <li key={s.t}><b>{i + 1}. {s.t}</b>{s.d}</li>)}

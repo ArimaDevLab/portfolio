@@ -5,9 +5,9 @@ import { useEffect, useRef, useState } from "react";
 type Stat = { label: string; value: string; tone?: "ok" | "warn" | "ng" };
 type Msg = { who: "me" | "ai" | "sys"; text: string; chips?: string[]; stats?: Stat[] };
 
-// 住所クリーナー for kintone の開発での、実際のやりとりをもとに短くまとめたもの
+// 住所クリーナー for Kintone の開発での、実際のやりとりをもとに短くまとめたもの
 const MSGS: Msg[] = [
-  { who: "me", text: "kintone のプロキシ経由で、1回にどこまで送れるか測って。時間切れと、送る・受け取る大きさの上限も。" },
+  { who: "me", text: "Kintone のプロキシ経由で、1回にどこまで送れるか測って。時間切れと、送る・受け取る大きさの上限も。" },
   {
     who: "ai",
     text: "測りました。時間切れは60秒です。55秒までは成功し、65秒と90秒はどちらも60.1秒で GAIA_PR03 になりました。受け取りは9MBまで成功、11MBは GAIA_PR01 で、公式の10MBの上限どおりです。",
@@ -29,7 +29,7 @@ const MSGS: Msg[] = [
       { label: "エラー", value: "0件", tone: "ok" },
     ],
   },
-  { who: "ai", text: "もう1点。設定画面の「接続テスト」は、kintone の仕様で設定画面からはプロキシが使えず、75秒待ってエラーを出すだけでした。開発用のメモに残してあります。", chips: ["📝 CLAUDE.md に記録"] },
+  { who: "ai", text: "もう1点。設定画面の「接続テスト」は、Kintone の仕様で設定画面からはプロキシが使えず、75秒待ってエラーを出すだけでした。開発用のメモに残してあります。", chips: ["📝 CLAUDE.md に記録"] },
   { who: "me", text: "接続テストのボタンはやめよう。保存のあとに「レコード画面の『住所を正規化』で確かめてください」と案内する形で。試験用のキーも止めておいて。" },
   { who: "sys", text: "仕様に反映して、公開の準備へ 🚀" },
 ];
@@ -74,7 +74,7 @@ export default function ChatReplay() {
     <div className="chat" ref={box}>
       <div className="chat-head">
         <span className="chat-dot" /><span className="chat-dot" /><span className="chat-dot" />
-        <span className="chat-title">住所クリーナー for kintone の開発より（実際のやりとりを短くまとめたもの）</span>
+        <span className="chat-title">住所クリーナー for Kintone の開発より（実際のやりとりを短くまとめたもの）</span>
       </div>
       <ol className="chat-log" ref={log} aria-live="off">
         {MSGS.slice(0, shown).map((m, i) => (

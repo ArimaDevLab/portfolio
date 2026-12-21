@@ -4,7 +4,7 @@ import { site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: `お問い合わせ | ${site.name}`,
-  description: "kintoneのカスタマイズ・プラグイン開発、アプリの診断・見直し、外部サービスとの連携などのご相談はこちらから。",
+  description: "Kintoneのカスタマイズ・プラグイン開発、アプリの診断・見直し、外部サービスとの連携などのご相談はこちらから。",
 };
 
 export default async function ContactPage({ searchParams }: { searchParams: Promise<{ topic?: string }> }) {

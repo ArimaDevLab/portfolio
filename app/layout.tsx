@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: site.title,
     description: site.description,
     locale: "ja_JP",
-    images: [{ url: "/og-2.jpg", width: 1200, height: 630, alt: "ahill｜kintoneの手作業を、カスタマイズで仕組みに。" }],
+    images: [{ url: "/og-2.jpg", width: 1200, height: 630, alt: "ahill｜Kintoneの手作業を、カスタマイズで仕組みに。" }],
   },
   twitter: { card: "summary_large_image", title: site.title, description: site.description, images: ["/og-2.jpg"] },
 };

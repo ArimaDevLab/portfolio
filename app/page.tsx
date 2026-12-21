@@ -61,8 +61,8 @@ export default function Home() {
   const prices = [
     { tag: "診断", name: plan.name, price: plan.price, unit: "", was: plan.was, note: plan.priceNote },
     addr && { tag: "プラグイン", name: "住所クリーナー", price: "3,000円〜", unit: "/ 月", note: addr.badge ?? "", href: addr.href },
-    { tag: "無料版あり", name: "自動採番プラグイン", price: "15,000円", unit: "（税込）", note: "有料版は買い切り・1 kintoneドメイン。無料版があります", href: "/works/kintone-auto-numbering" },
-    { tag: "無料版あり", name: "条件で色付けプラグイン", price: "9,800円", unit: "（税込）", note: "有料版は買い切り・1 kintoneドメイン。無料版があります", href: "/works/kintone-list-highlight" },
+    { tag: "無料版あり", name: "自動採番プラグイン", price: "15,000円", unit: "（税込）", note: "有料版は買い切り・1 Kintoneドメイン。無料版があります", href: "/works/kintone-auto-numbering" },
+    { tag: "無料版あり", name: "条件で色付けプラグイン", price: "9,800円", unit: "（税込）", note: "有料版は買い切り・1 Kintoneドメイン。無料版があります", href: "/works/kintone-list-highlight" },
   ].filter(Boolean) as { tag: string; name: string; price: string; unit: string; was?: string; note: string; href?: string }[];
 
   // 料金カードの差し色（ロゴの4色）

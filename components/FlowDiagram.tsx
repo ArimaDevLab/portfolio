@@ -1,4 +1,4 @@
-// 紹介スライドの図：バラバラな入力が kintone にまとまり、Zapier・Make・API で必要な所へ流れていく様子
+// 紹介スライドの図：バラバラな入力が Kintone にまとまり、Zapier・Make・API で必要な所へ流れていく様子
 const L = [
   { y: 92, label: "Webフォーム" },
   { y: 220, label: "メール・添付" },
@@ -23,7 +23,7 @@ function Node({ x, y, label }: { x: number; y: number; label: string }) {
 
 export default function FlowDiagram() {
   return (
-    <svg className="fd" viewBox="0 0 600 440" role="img" aria-label="フォームやメール、Excelなどバラバラな入力がkintoneにまとまり、Zapier・Make・APIでSlackや会計ソフト、帳票へ自動で流れていく図">
+    <svg className="fd" viewBox="0 0 600 440" role="img" aria-label="フォームやメール、Excelなどバラバラな入力がKintoneにまとまり、Zapier・Make・APIでSlackや会計ソフト、帳票へ自動で流れていく図">
       <defs>
         <filter id="fd-glow" x="-200%" y="-200%" width="500%" height="500%">
           <feGaussianBlur stdDeviation="3" result="b" />
@@ -62,12 +62,12 @@ export default function FlowDiagram() {
       {L.map((n) => <Node key={n.label} x={72} y={n.y} label={n.label} />)}
       {R.map((n) => <Node key={n.label} x={528} y={n.y} label={n.label} />)}
 
-      {/* まんなかの kintone */}
+      {/* まんなかの Kintone */}
       <g className="fd-hub">
         <circle className="fd-ring" cx={300} cy={220} r={70} />
         <circle className="fd-ring r2" cx={300} cy={220} r={70} />
         <rect x={236} y={156} width={128} height={128} rx={30} />
-        <text className="t1" x={300} y={218}>kintone</text>
+        <text className="t1" x={300} y={218}>Kintone</text>
         <text className="t2" x={300} y={244}>ひとつにまとめる</text>
       </g>
 

@@ -1,19 +1,19 @@
 // サイト全体の文言はここで変更できます。
 export const site = {
   name: "ahill",
-  title: "ahill | kintoneのカスタマイズ・プラグイン開発",
+  title: "ahill | Kintoneのカスタマイズ・プラグイン開発",
   description:
-    "kintoneのカスタマイズJS・プラグイン開発と、Zapier・Makeなどとの連携を、企画・仕様設計から導入まで一人で担当します。実装にはAI（Claude Code）を活用し、短期間で形にします。",
+    "KintoneのカスタマイズJS・プラグイン開発と、Zapier・Makeなどとの連携を、企画・仕様設計から導入まで一人で担当します。実装にはAI（Claude Code）を活用し、短期間で形にします。",
 
   hero: {
-    headline: ["kintoneの手作業を、", "仕組みに変える。"],
+    headline: ["Kintoneの手作業を、", "仕組みに変える。"],
     // 見出しの中で、オレンジのマーカーを引く言葉
     accent: "仕組み",
     // 見出しの下に並べる「できること」の札
     chips: ["プラグイン開発", "カスタマイズJS", "アプリ診断", "外部連携", "業務の整理", "導入・改善"],
     // 見出しの上に出す小さなお知らせ（不要になったら notice ごと消す）
     notice: { label: "掲載", text: "営業日計算サンプルJSが窓の杜で紹介されました", href: "/news/2026-12-08-madonomori-business-days" },
-    lead: "kintoneのカスタマイズJS・プラグイン開発と、Zapier・Makeなどとの連携を、企画・仕様設計から導入まで一人で担当します。実装にはAI（Claude Code）を活用し、短期間で形にします。",
+    lead: "KintoneのカスタマイズJS・プラグイン開発と、Zapier・Makeなどとの連携を、企画・仕様設計から導入まで一人で担当します。実装にはAI（Claude Code）を活用し、短期間で形にします。",
     // 最初の画面で、ノートパソコンの横に並べる4つ（products はプロダクトの数を自動で入れる）
     badges: [
       { top: "公開・試作した", big: "products", bottom: "プロダクト" },
@@ -24,17 +24,17 @@ export const site = {
   },
   email: "ahill.works@outlook.jp",
 
-  // トップのスライダーに出す kintone のプロダクト（並べた順に表示）。slug は content/works のファイル名
+  // トップのスライダーに出す Kintone のプロダクト（並べた順に表示）。slug は content/works のファイル名
   // kind: 種類、name: サムネイルの短い名前、catch: 製品の一文（\n の位置で改行）
   // say: 最初の画面のロボットのセリフ、screen: ノートパソコンに映す画像（省略するとカード画像）
   // トップページ：製品カード（写真つき）と、3つの約束
   home: {
     // ファーストビューの大きな画面（タブで切り替え）
     showcase: [
-      { key: "check", label: "ガバナンス診断", title: "kintone 環境 健康診断レポート（デモ用の架空のデータ）", href: "/works/kintone-check", video: "/home/demo-check.mp4", img: "/home/demo-check-poster.webp", alt: "健康診断レポートの画面。サマリー、アプリ一覧、依存関係図を順に見せる動画" },
-      { key: "address", label: "住所クリーナー", title: "住所の一括正規化（kintone）", href: "/works/address-cleaner", img: "/home/demo-address.webp", alt: "住所の一括正規化の確認画面。変更前と変更後を並べて表示" },
-      { key: "numbering", label: "自動採番", title: "kintone 自動採番プラグイン（見積書アプリの例）", href: "/works/kintone-auto-numbering", img: "/home/demo-numbering.webp", alt: "見積書アプリの一覧。見積番号の列に、Q-202612-0001 の形式で番号が付いている。下に番号の書式の設定画面がある。" },
-      { key: "highlight", label: "色付け", title: "kintone 条件で色付けプラグイン（一覧の行やセルに色）", href: "/works/kintone-list-highlight", img: "/home/demo-list-highlight.webp", alt: "点検日が過ぎた行が赤、3日以内の行が黄に色付けされたkintoneの一覧と、条件と色を選ぶ設定画面" },
+      { key: "check", label: "ガバナンス診断", title: "Kintone 環境 健康診断レポート（デモ用の架空のデータ）", href: "/works/kintone-check", video: "/home/demo-check.mp4", img: "/home/demo-check-poster.webp", alt: "健康診断レポートの画面。サマリー、アプリ一覧、依存関係図を順に見せる動画" },
+      { key: "address", label: "住所クリーナー", title: "住所の一括正規化（Kintone）", href: "/works/address-cleaner", img: "/home/demo-address.webp", alt: "住所の一括正規化の確認画面。変更前と変更後を並べて表示" },
+      { key: "numbering", label: "自動採番", title: "Kintone 自動採番プラグイン（見積書アプリの例）", href: "/works/kintone-auto-numbering", img: "/home/demo-numbering.webp", alt: "見積書アプリの一覧。見積番号の列に、Q-202612-0001 の形式で番号が付いている。下に番号の書式の設定画面がある。" },
+      { key: "highlight", label: "色付け", title: "Kintone 条件で色付けプラグイン（一覧の行やセルに色）", href: "/works/kintone-list-highlight", img: "/home/demo-list-highlight.webp", alt: "点検日が過ぎた行が赤、3日以内の行が黄に色付けされたKintoneの一覧と、条件と色を選ぶ設定画面" },
     ],
     products: [
       { slug: "kintone-check", name: "ガバナンス診断", line: "全アプリを読み取り専用で巡回し、健康診断レポートに。", tag: "モニター募集中", img: "check", alt: "紺色のラメの写真" },
@@ -68,13 +68,13 @@ export const site = {
   // 空のあいだは、送信ボタンを押すとメールアプリが入力内容入りで開く。
   // トップの「つくったもの」：系統ごとのタブ。並び順もここで決める（name は一覧での短い名前）
   productCategories: [
-    { key: "kintone", label: "kintone", lead: "kintoneのプラグイン・カスタマイズ", main: true, items: [
+    { key: "kintone", label: "Kintone", lead: "Kintoneのプラグイン・カスタマイズ", main: true, items: [
       { slug: "kintone-check", name: "棚卸し・ガバナンス診断" },
-      { slug: "address-cleaner", name: "住所クリーナー for kintone" },
+      { slug: "address-cleaner", name: "住所クリーナー for Kintone" },
       { slug: "similar-records", name: "類似レコード表示" },
       { slug: "pdf-compare-viewer", name: "PDF並べて比較ビューア" },
       { slug: "record-expiry", name: "レコード賞味期限" },
-      { slug: "kintone-cross-search", name: "kintone横断検索" },
+      { slug: "kintone-cross-search", name: "Kintone横断検索" },
       { slug: "kintone-redact", name: "黒塗り添付プラグイン" },
       { slug: "kintone-auto-numbering", name: "自動採番プラグイン" },
       { slug: "kintone-list-highlight", name: "条件で色付けプラグイン" },
@@ -115,8 +115,8 @@ export const site = {
       { slug: "onstayly", name: "いるだけの町" },
       { slug: "crowd-tag", name: "Crowd Tag" },
     ] },
-    { key: "biz", label: "仕事まわり", lead: "kintoneや書類まわりの、無料で使えるサンプルとツール", items: [
-      { slug: "kintone-business-days", name: "営業日計算サンプルJS（kintone）" },
+    { key: "biz", label: "仕事まわり", lead: "Kintoneや書類まわりの、無料で使えるサンプルとツール", items: [
+      { slug: "kintone-business-days", name: "営業日計算サンプルJS（Kintone）" },
       { slug: "pdf-seamless", name: "PDFシームレス" },
       { slug: "jp-address-api", name: "住所正規化・英語表記API" },
     ] },
@@ -133,7 +133,7 @@ export const site = {
     why: [
       { icon: "pc", title: "パソコンの中で完結", body: "画像やPDFの読み取り、黒塗り、文字起こしは、すべて使っている端末の中で処理します。" },
       { icon: "web", title: "インストールなしで試せる", body: "多くはブラウザで開くだけ。社内PCにソフトを入れる申請の前に、まず使い勝手を確かめられます。" },
-      { icon: "kintone", title: "kintoneにもつなげる", body: "読み取った結果をkintoneに入れる、添付する前に黒塗りする。業務の流れに合わせて調整できます。" },
+      { icon: "kintone", title: "Kintoneにもつなげる", body: "読み取った結果をKintoneに入れる、添付する前に黒塗りする。業務の流れに合わせて調整できます。" },
     ],
     // slug は content/works のファイル名。who: 向いている職場
     tools: [
@@ -152,9 +152,9 @@ export const site = {
         { t: "業務のヒアリング", d: "どの書類を、誰が、どれくらい扱うか" },
         { t: "ツールの選定と設定", d: "社内PCでの動作確認、使う項目の調整" },
         { t: "使い方の説明会（オンライン30分）", d: "説明資料と、セキュリティ担当向けの説明書つき" },
-        { t: "kintone連携のご相談", d: "CSV取り込み、添付前の黒塗りなど" },
+        { t: "Kintone連携のご相談", d: "CSV取り込み、添付前の黒塗りなど" },
       ],
-      note: "ツールの改修や、kintoneプラグインの作成は別途お見積もりです。",
+      note: "ツールの改修や、Kintoneプラグインの作成は別途お見積もりです。",
     },
   },
 
@@ -162,7 +162,7 @@ export const site = {
   service: {
     headline: ["「標準機能では", "できません」で、"],
     accent: "終わらせない。",
-    lead: "kintoneの標準機能で届かないところを、カスタマイズ・プラグイン・外部連携で埋めます。新しく作るだけでなく、今あるアプリの見直しや、「これ、kintoneでできる？」というご相談からお受けします。",
+    lead: "Kintoneの標準機能で届かないところを、カスタマイズ・プラグイン・外部連携で埋めます。新しく作るだけでなく、今あるアプリの見直しや、「これ、Kintoneでできる？」というご相談からお受けします。",
     bubbles: ["この計算、自動にできる？", "アプリが増えすぎて…", "チャットにも通知したい"],
     items: [
       { icon: "code", title: "カスタマイズJS", body: ["自動計算・入力チェック", "画面の使いやすさの調整"] },
@@ -185,7 +185,7 @@ export const site = {
   about: {
     title: "何をつくるかを決めて、最後まで届ける。",
     body: [
-      "kintoneを中心に、企画・仕様設計・品質確認・公開を担当するプロダクトマネージャーです。「こういうものがほしい」という段階からご一緒し、誰の何を解決するのかを整理して、仕様に落とし込みます。",
+      "Kintoneを中心に、企画・仕様設計・品質確認・公開を担当するプロダクトマネージャーです。「こういうものがほしい」という段階からご一緒し、誰の何を解決するのかを整理して、仕様に落とし込みます。",
       "実装にはAI（Claude Code）を活用しています。先に仕様とテストを用意してから任せるので、速さと品質を両立できます。これまでのツールやサービスは、すべて企画から公開まで自分で担当してきました。",
       "最近は、歯科医院向けのGoogleマップ運用サービス「ジエルブ」も始めました。ツールをつくるだけでなく、続けて支える仕事にも広げています。",
     ],
@@ -207,7 +207,7 @@ export const site = {
 
   // 「私について」ページ（/about）
   profile: {
-    lead: "ahill（アヒル）として、kintoneのカスタマイズやプラグインを中心に、業務の手作業を仕組みに置き換える道具を、企画から公開まで一人でつくっています。",
+    lead: "ahill（アヒル）として、Kintoneのカスタマイズやプラグインを中心に、業務の手作業を仕組みに置き換える道具を、企画から公開まで一人でつくっています。",
     points: [
       { title: "決めるのは人、書くのはAI", body: "何をつくるか、どう動くべきか、何を正解とするかは自分で決め、仕様書とテストにしてから実装をAIに任せます。" },
       { title: "確かめてから出す", body: "評価用のデータや、調整に使っていないデータで動きを確かめ、分からないことは分からないと書いてから公開します。" },
@@ -231,7 +231,7 @@ export const site = {
         { name: "Supabase", role: "ログイン・データベース", body: "GitHubログインや、みんなの投稿を保存する仕組みに。", works: ["bridge-note", "onstayly"] },
       ] },
       { en: "WORK", ja: "業務をつくる", tools: [
-        { name: "kintone", role: "JSカスタマイズ・プラグイン・REST API", body: "画面の改修から、プラグイン、外部連携、環境全体の診断ツールまで。", badge: "kintone", works: ["address-cleaner", "similar-records", "pdf-compare-viewer", "kintone-redact"] },
+        { name: "Kintone", role: "JSカスタマイズ・プラグイン・REST API", body: "画面の改修から、プラグイン、外部連携、環境全体の診断ツールまで。", badge: "kintone", works: ["address-cleaner", "similar-records", "pdf-compare-viewer", "kintone-redact"] },
       ] },
       { en: "CONNECT", ja: "つなぐ・申請する", tools: [
         { name: "Chrome ウェブストア", role: "拡張機能の公開と審査", body: "権限の説明やプライバシーポリシーも自分で用意して公開。", badge: "3本公開", works: ["trend-watcher", "tabless-search", "boxlate"] },
@@ -247,7 +247,7 @@ export const site = {
     monitor: { slots: 5, until: "2027年3月末", after: "50,000円" },
     plans: [
       {
-        key: "check", ask: "まずは現状を知りたい", name: "kintone健康診断", main: true,
+        key: "check", ask: "まずは現状を知りたい", name: "Kintone健康診断", main: true,
         price: "無料", was: "50,000円", priceNote: "モニター（先着5社・2027年3月末まで）",
         body: "使っていないアプリ、重複しているアプリ、広すぎる権限を洗い出し、「どこから直すと効果が大きいか」を優先順位つきのレポートにまとめます。30分の報告会つき。",
         exTitle: "こんな結果が出ます", ex: "「1年以上使われていないアプリ 12個」「全員が編集できるアプリ 5個」など、数字で分かるレポート",
@@ -264,15 +264,15 @@ export const site = {
       {
         key: "project", ask: "仕組みごと変えたい", name: "連携・業務改善プロジェクト",
         price: "150,000", unit: "円〜", priceNote: "API連携・プラグイン開発は 300,000円〜",
-        body: "フォームやチャット、外部サービスとkintoneをつなぎ、手作業の転記をなくします。業務の整理から一緒に考え、試作を見ながら進めます。",
-        exTitle: "よくある例", ex: "Webフォームの回答をkintoneに自動登録し、担当者のチャットに通知 → 約180,000円",
+        body: "フォームやチャット、外部サービスとKintoneをつなぎ、手作業の転記をなくします。業務の整理から一緒に考え、試作を見ながら進めます。",
+        exTitle: "よくある例", ex: "Webフォームの回答をKintoneに自動登録し、担当者のチャットに通知 → 約180,000円",
         tags: ["約2週間〜2か月", "個別見積もり"],
       },
     ],
     // 月額・買い切りで使えるプラグイン・製品（販売準備中のものは soon: true）
     products: [
       {
-        key: "address-cleaner", name: "住所クリーナー for kintone", soon: false, href: "/works/address-cleaner",
+        key: "address-cleaner", name: "住所クリーナー for Kintone", soon: false, href: "/works/address-cleaner",
         badge: "先着3社 モニター募集中",
         lead: "住所の表記ゆれを直し、郵便番号・建物名・階・部屋・英語住所を別の項目に書き分けるプラグイン。今ある住所は「初回データ整備パック」でまとめて整え、その後に増える住所は月額プランで整えます。",
         plans: [
@@ -298,11 +298,11 @@ export const site = {
       },
     ],
     care: [
-      { name: "保守ライト", price: "10,000", items: ["作ったものの不具合対応", "kintoneの大きな更新のときの動作確認（年4回ほど）", "メール相談 月5件まで（3営業日以内にお返事）"] },
+      { name: "保守ライト", price: "10,000", items: ["作ったものの不具合対応", "Kintoneの大きな更新のときの動作確認（年4回ほど）", "メール相談 月5件まで（3営業日以内にお返事）"] },
       { name: "保守スタンダード", price: "30,000", items: ["ライトの内容すべて", "小さな修正 月2時間まで", "月1回のオンライン相談（30分）"] },
     ],
     includes: ["ヒアリング、仕様のまとめ", "実装、テスト、設置", "簡単な使い方の説明"],
-    excludes: ["kintoneや外部サービスの利用料", "有料プラグインのライセンス料", "途中での大きな仕様変更（その都度ご相談）"],
+    excludes: ["Kintoneや外部サービスの利用料", "有料プラグインのライセンス料", "途中での大きな仕様変更（その都度ご相談）"],
     flow: [
       { t: "ご相談", d: "フォームかメールで。2営業日以内にお返事します" },
       { t: "ヒアリング", d: "30分のオンラインで（無料）" },
@@ -323,7 +323,7 @@ export const site = {
     ],
     monitorSafety: [
       "読むのはアプリの設定と、レコードの件数・最終更新日時・直近の更新者だけです。顧客名や金額などの業務データと添付ファイルは読みません",
-      "kintoneへの書き込みや削除は一切しません（ツールの仕組みとして、読み取り以外の操作を送れないようにしています）",
+      "Kintoneへの書き込みや削除は一切しません（ツールの仕組みとして、読み取り以外の操作を送れないようにしています）",
       "取得した情報とレポートは、診断を行うPCの中だけに保存し、外部のサービスには送りません",
       "診断が終わったら、診断用アカウントは削除してください",
     ],
@@ -338,6 +338,6 @@ export const site = {
 
   contact: {
     title: "まずは、お話を聞かせてください。",
-    body: "何をつくるか決まっていない段階や、kintoneのどこを自動化できるか知りたい、といったご相談も歓迎です。",
+    body: "何をつくるか決まっていない段階や、Kintoneのどこを自動化できるか知りたい、といったご相談も歓迎です。",
   },
 };

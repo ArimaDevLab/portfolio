@@ -69,7 +69,7 @@ export default function HeroSlider({ intro, slides, stats = [] }: Props) {
     <section
       className="hs"
       aria-roledescription="carousel"
-      aria-label="kintone のプロダクト"
+      aria-label="Kintone のプロダクト"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocusCapture={(e) => { if ((e.target as HTMLElement).matches(":focus-visible")) setPaused(true); }}
@@ -93,7 +93,7 @@ export default function HeroSlider({ intro, slides, stats = [] }: Props) {
           <div className="hs-slide hs-intro" role="group" aria-roledescription="slide" aria-label={`1 / ${total}`} aria-hidden={index !== 0} inert={index !== 0 ? true : undefined}>
             <div className="hs-inner">
               <div className="hs-text">
-                <p className="hs-kind">kintone のカスタマイズ・プラグイン開発</p>
+                <p className="hs-kind">Kintone のカスタマイズ・プラグイン開発</p>
                 <h1>
                   {intro.headline.map((l) => (
                     <span key={l}>{l}</span>
@@ -116,7 +116,7 @@ export default function HeroSlider({ intro, slides, stats = [] }: Props) {
               <div className="hs-inner">
                 <div className="hs-text">
                   <p className="hs-kind">
-                    kintone {s.kind}
+                    Kintone {s.kind}
                     {s.status && <span className="hs-status">{s.status}</span>}
                   </p>
                   <p className="hs-catch">{s.catch.split("\n").map((l) => <span key={l}>{l}</span>)}</p>

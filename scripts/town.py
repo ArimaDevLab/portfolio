@@ -141,7 +141,7 @@ bridge_x(5.5,-14,-1,-300); bridge_x(5.5,13,26,-190); bridge_y(5.5,-14,-1,-300); 
 # ---------- 建物 ----------
 BL=shade('#7fb4e8','#3d8bd8','#2a6fbb'); NV=shade('#5a86c9','#2b5ea8','#1d4686'); LT=shade('#c9dcf3','#a9c5ea','#8aaedd')
 DROP_CLS='tw-drop'; DROP=0.55
-# kintone 工房：段々のタワー
+# Kintone 工房：段々のタワー
 x,y=2,1.2
 box(x,y,2.6,2.6,1.2,0,NV)
 box(x+0.3,y+0.3,2.0,2.0,5.2,0,BL,extra=grid_y(x+0.3,y+0.3,2.0,2.0,0,5.2,7,3,'#cfe6ff',True)+grid_x(x+0.3,y+0.3,2.0,2.0,0,5.2,7,3,'#a8d0f7',True))
@@ -223,8 +223,8 @@ def pin(x,y,z,label,sub,href,col='#f5a524'):
     s='<a href="%s" class="tw-pin" aria-label="%s：%s"><g transform="translate(%.1f %.1f)"><g class="tw-pin-in"><path d="M0 0 C-14 -16 -18 -24 -18 -32 A18 18 0 1 1 18 -32 C18 -24 14 -16 0 0Z" fill="%s" stroke="#fff" stroke-width="3"/><circle cy="-32" r="6.5" fill="#fff"/>'%(href,label,sub,px,py,col)
     s+='<g transform="translate(24 -80)" filter="url(#tw-sh)"><rect width="%d" height="52" rx="14" fill="#fff"/><text x="14" y="22" font-size="16" font-weight="900" fill="#0b3f68">%s</text><text x="14" y="40" font-size="11.5" font-weight="700" fill="#586776">%s</text></g></g></g></a>'%(lw,label,sub)
     add(1000+x+y,'<g class="tw-pop" style="animation-delay:%.2fs">%s</g>'%(2.3+0.15*PIN_I[0],s)); PIN_I[0]+=1
-pin(3.3,2.5,7.5,'kintone 工房','プラグイン・カスタマイズ','/#works')
-pin(9.2,2.6,4.6,'診断ラボ','kintone 健康診断','/pricing',col='#ff7a6b')
+pin(3.3,2.5,7.5,'Kintone 工房','プラグイン・カスタマイズ','/#works')
+pin(9.2,2.6,4.6,'診断ラボ','Kintone 健康診断','/pricing',col='#ff7a6b')
 pin(3.0,8.5,2.3,'ローカル倉庫','外に出さないツール','/local',col='#1f6fb8')
 pin(9.4,9.2,3.4,'作品の公園','ゲーム・拡張機能','/lab',col='#4fae5b')
 DROP=2.1

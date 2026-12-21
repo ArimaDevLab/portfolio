@@ -32,7 +32,7 @@ export default function TownHero({ notice, headline, accent, lead, featured = []
           className="tw-svg"
           viewBox="0 0 1600 900"
           role="img"
-          aria-label="kintone工房・診断ラボ・ローカル倉庫・作品の公園が並ぶ、浮島の街のイラスト"
+          aria-label="Kintone工房・診断ラボ・ローカル倉庫・作品の公園が並ぶ、浮島の街のイラスト"
           dangerouslySetInnerHTML={{ __html: TOWN_SVG }}
         />
       </div>

@@ -24,7 +24,7 @@ export default function AboutPage() {
   const kintoneCount = count(site.productCategories.filter((c) => c.key === "kintone"));
   const stats = [
     { n: total, unit: "本", label: "公開・試作したプロダクト" },
-    { n: kintoneCount, unit: "本", label: "kintoneのプロダクト" },
+    { n: kintoneCount, unit: "本", label: "Kintoneのプロダクト" },
     { n: site.skills.places.n, unit: "か所", label: site.skills.places.label, note: site.skills.places.note },
     { n: 1, unit: "回", label: "窓の杜で見出し掲載", hot: true },
   ];

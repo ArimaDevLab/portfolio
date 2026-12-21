@@ -6,7 +6,7 @@ import { site } from "@/site.config";
 
 const BASE = "https://arima-dev-lab.vercel.app";
 
-// Google Search Console に送るサイトマップ（/sitemap.xml）。kintone のページを優先して見てもらう
+// Google Search Console に送るサイトマップ（/sitemap.xml）。Kintone のページを優先して見てもらう
 export default function sitemap(): MetadataRoute.Sitemap {
   const kintone = new Set(site.productCategories.find((c) => c.key === "kintone")?.items.map((i) => i.slug) ?? []);
   const pages: MetadataRoute.Sitemap = [
