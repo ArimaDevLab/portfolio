@@ -1094,6 +1094,7 @@ img { max-width: 100%; }
 .footer-inner .brand { font-size: 15px; }
 .site-footer nav { font-size: 13px; }
 .site-footer .copy { margin: 0; padding: 0; }
+.footer-note { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter) 26px; font-size: 12px; line-height: 1.8; color: var(--muted); }
 
 /* /about の「仕事の進め方」 */
 .style-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: clamp(24px, 5vw, 72px); align-items: start; }

@@ -91,6 +91,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </nav>
             <p className="copy">© {new Date().getFullYear()} {site.name}</p>
           </div>
+          {/* サイボウズ社の二次利用の条件：画面キャプチャはサイボウズのサービスの画面である旨、商標の帰属を明記する */}
+          <p className="footer-note">
+            このサイトに掲載している Kintone の画面は、サイボウズ株式会社のサービス「Kintone」の画面です。
+            <br />
+            Kintoneは、サイボウズ株式会社の登録商標です。
+          </p>
         </footer>
       </body>
     </html>
