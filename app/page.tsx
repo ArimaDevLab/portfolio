@@ -84,7 +84,7 @@ export default function Home() {
             <br className="hm-br" />
             {site.hero.headline[1]}
           </h1>
-          <p className="hm-lead">診断。整理。黒塗り。転記。手でやっている作業を、ひとりで企画から公開まで。</p>
+          <p className="hm-lead">大きな開発会社に頼むほどでもない、細かな業務の悩みを、お手頃価格で。</p>
           <div className="hm-cta">
             <Link className="hm-btn" href="/contact">無料で相談する</Link>
             <Link className="hm-btn2" href="/pricing">料金の目安を見る</Link>
