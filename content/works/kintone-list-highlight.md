@@ -19,7 +19,7 @@ draft: false
 - **Kintone の公式の API だけで色を付けます。** Kintone の画面の内部の作りに頼らないので、Kintone のアップデートで壊れにくい作りです。
 - **外部のサーバーには通信しません。** すべて Kintone の中で動きます。
 
-**ダウンロード:** [無料版の ZIP](/downloads/kintone-list-highlight-free.zip) ／ 有料版: 9,800円（税込）（1 Kintone ドメイン・買い切り）
+**ダウンロード:** [無料版の ZIP](/dl/kintone-list-highlight-free.zip) ／ 有料版: 9,800円（税込）（1 Kintone ドメイン・買い切り）
 
 [導入手順](/works/kintone-list-highlight/setup) ／ [料金と購入の流れ](/works/kintone-list-highlight/pricing) ／ [よくある質問](/works/kintone-list-highlight/faq) ／ [変更履歴](/works/kintone-list-highlight/changelog)
 

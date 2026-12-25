@@ -18,7 +18,7 @@ draft: false
 - **CSV や API で登録したレコードにも、後から番号を付けられます**（有料版）。一覧画面のボタンから、番号が空のレコードにまとめて付けます。
 - **外部のサーバーには通信しません。** すべて Kintone の中で動きます。
 
-**ダウンロード:** [無料版の ZIP](/downloads/kintone-auto-numbering-free.zip) ／ 有料版: 15,000円（税込）（1 Kintone ドメイン・買い切り）
+**ダウンロード:** [無料版の ZIP](/dl/kintone-auto-numbering-free.zip) ／ 有料版: 15,000円（税込）（1 Kintone ドメイン・買い切り）
 
 [導入手順](/works/kintone-auto-numbering/setup) ／ [料金と購入の流れ](/works/kintone-auto-numbering/pricing) ／ [よくある質問](/works/kintone-auto-numbering/faq) ／ [変更履歴](/works/kintone-auto-numbering/changelog)
 

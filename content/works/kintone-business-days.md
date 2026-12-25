@@ -16,7 +16,7 @@ draft: false
 
 Kintoneのアプリで受注日や申請日を入れると、土日・祝日などを飛ばした「N営業日後（前）」の日付を、納期や期限のフィールドに自動で入れるカスタマイズ用のJavaScriptです。1つのファイルをアプリにアップロードするだけで使える、無料のサンプルとして配布しています。
 
-**[サンプルJSをダウンロード（ZIP・無料）](/downloads/kintone-business-days-sample.zip)**
+**[サンプルJSをダウンロード（ZIP・無料）](/dl/kintone-business-days-sample.zip)**
 
 **今後**：設定画面から項目を選べる有料のKintoneプラグイン版を準備しています。
 
