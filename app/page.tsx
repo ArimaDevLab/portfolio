@@ -6,6 +6,7 @@ import TechMarquee from "@/components/TechMarquee";
 import { fmtDate, getNews, KIND_LABEL } from "@/lib/news";
 import { getWork, getWorks } from "@/lib/works";
 import { site } from "@/site.config";
+import TrendPromo from "@/components/TrendPromo";
 import "./home.css";
 
 // 掲載（窓の杜など）の名前：「〜（英語名）」の括弧の中を短い名前に。「（無料）」のような添え書きは名前にしない
@@ -71,6 +72,7 @@ export default function Home() {
   return (
     <main className="hm">
       <RevealObserver />
+      <TrendPromo users={78} />
 
       {/* ファーストビュー：中央に見出し、すぐ下に大きな画面 */}
       <section className="hm-hero">
@@ -112,6 +114,18 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      {/* 自作・公開中の実績（Chrome拡張） */}
+      <section className="hm-own">
+        <div className="hm-wrap hm-own-in">
+          <span className="hm-own-tag">自作・公開中</span>
+          <span className="hm-own-main"><b>Chrome拡張 Trend Watcher</b><em>1週間で約78人が利用中</em></span>
+          <span className="hm-own-links">
+            <a href="https://chromewebstore.google.com/detail/trend-watcher/kjhgnigmgpafhicbkoeffjhanlicbbgd" target="_blank" rel="noopener noreferrer" className="hm-ulink">Chrome ウェブストア ↗</a>
+            <Link href="/works/trend-watcher" className="hm-ulink">詳しく見る →</Link>
+          </span>
+        </div>
+      </section>
 
       {/* 製品（写真つきのカード） */}
       <section id="products" className="hm-sec soft">

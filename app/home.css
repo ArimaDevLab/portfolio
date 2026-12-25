@@ -166,3 +166,24 @@ a.hm-card:hover { border-color: #9fc3e4; box-shadow: 0 10px 26px rgba(11, 63, 10
   .tm-row { flex-wrap: wrap; justify-content: center; row-gap: 12px; padding: 0 16px; }
 }
 @media (max-width: 640px) { .tm-chip { padding: 10px 18px 10px 12px; font-size: 14px; } .tm-chip img { width: 22px; height: 22px; } }
+
+/* 自作・公開中の実績帯 */
+.hm-own { background: #fff; padding: 16px 0; border-bottom: 1px solid #efe2c4; }
+.hm-own-in { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: center; }
+.hm-own-tag { background: #f6b52a; color: #0b3f68; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; }
+.hm-own-main { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; color: #0b3f68; font-size: 15px; }
+.hm-own-main em { font-style: normal; background: #fff2cf; border-radius: 999px; padding: 2px 12px; font-size: 13px; }
+.hm-own-links { display: flex; gap: 16px; font-size: 14px; }
+@media (max-width: 640px) { .hm-own-in { flex-direction: column; align-items: flex-start; gap: 8px; } }
+
+/* 右下の小さなカード（スマホでは出さない） */
+.tp-card { position: fixed; right: 20px; bottom: 20px; z-index: 60; display: flex; align-items: stretch; width: 340px; background: #fff; border-radius: 12px; box-shadow: 0 10px 30px rgba(11,63,104,.22); overflow: hidden; animation: tp-in .5s ease both; }
+.tp-ico { background: #0b3f68; width: 76px; display: flex; align-items: center; justify-content: center; flex: none; }
+.tp-body { display: flex; flex-direction: column; gap: 4px; padding: 13px 34px 13px 16px; color: #0b3f68; text-decoration: none; }
+.tp-pill { align-self: flex-start; background: #fff2cf; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 700; }
+.tp-sub { font-size: 12px; color: #5a6b7a; }
+.tp-title { font-size: 15px; }
+.tp-x { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 20px; line-height: 1; color: #5a6b7a; cursor: pointer; padding: 4px 6px; }
+@keyframes tp-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (max-width: 768px) { .tp-card { display: none; } }
+@media (prefers-reduced-motion: reduce) { .tp-card { animation: none; } }
